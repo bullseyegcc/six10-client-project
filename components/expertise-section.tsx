@@ -1,0 +1,111 @@
+import Image from "next/image";
+
+import type { Dictionary } from "@/get-dictionary";
+
+import { SectionSubtitle } from "./section-subtitle";
+
+const EXPERTISE_IMAGES = [
+  "/expertise/Frame 39671.png",
+  "/expertise/resilience.png",
+  "/expertise/project-dev.png",
+  "/expertise/project-strategic.png",
+  "/expertise/principal.png",
+] as const;
+
+type ExpertiseItemProps = {
+  title: string;
+  description: string;
+  imageSrc: string;
+  isLast?: boolean;
+};
+
+function ExpertiseItem({
+  title,
+  description,
+  imageSrc,
+  isLast = false,
+}: ExpertiseItemProps) {
+  return (
+    <article
+      className={`py-10 lg:py-12 ${isLast ? "" : "border-b border-[#1a2241]"}`}
+    >
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:gap-10">
+        <div className="relative pt-16 lg:pt-20">
+          <span
+            aria-hidden
+            className="absolute left-0 top-16 h-[21px] w-[18px] bg-[#1a2241] lg:top-20"
+          />
+          <h3 className="max-w-[265px] pl-[18px] text-[32px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:text-[38px] sm:leading-[42px]">
+            {title}
+          </h3>
+        </div>
+
+        <div className="flex flex-col items-end">
+          <div className="relative mb-6 h-[200px] w-full max-w-[416px] sm:h-[240px]">
+            <Image
+              src={imageSrc}
+              alt=""
+              fill
+              className="object-contain object-right mix-blend-hard-light"
+              sizes="(max-width: 768px) 100vw, 416px"
+            />
+          </div>
+          <p className="max-w-[416px] text-lg leading-7 text-[#666] sm:text-xl">
+            {description}
+          </p>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+type ExpertiseSectionProps = {
+  dictionary: Dictionary;
+};
+
+export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
+  const { expertise } = dictionary;
+
+  return (
+    <section className="bg-white">
+      <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12 lg:px-16">
+        <div className="lg:grid lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
+          <div className="flex flex-col justify-between gap-12 py-16 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:self-start lg:py-32">
+            <div className="flex flex-col gap-10 lg:gap-12">
+              <SectionSubtitle label={expertise.subtitle} variant="large" />
+
+              <h2 className="text-5xl font-medium leading-[1.15] tracking-[-0.028em] text-[#1a2241] sm:text-6xl sm:leading-[74px]">
+                {expertise.headline.part1}
+                <span className="text-[#ababab]">
+                  {expertise.headline.part2}
+                </span>
+              </h2>
+            </div>
+
+            <a
+              href="#contact"
+              className="inline-flex h-14 w-[200px] items-center justify-center gap-3 bg-[#1a2241] text-[15.75px] font-medium uppercase tracking-[0.025em] text-white transition-opacity hover:opacity-90"
+            >
+              {expertise.cta}
+              <span aria-hidden className="text-base leading-none">
+                →
+              </span>
+            </a>
+          </div>
+
+          <div className="pb-16 lg:pb-32 lg:pt-32">
+            {expertise.items.map((item, index) => (
+              <ExpertiseItem
+                key={item.title}
+                title={item.title}
+                description={item.description}
+                imageSrc={EXPERTISE_IMAGES[index]}
+                isLast={index === expertise.items.length - 1}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
