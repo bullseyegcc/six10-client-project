@@ -45,5 +45,26 @@
         "description": "We selectively invest our own capital in opportunities aligned with our long-term vision for resilience, security, infrastructure, and sustainable value creation."
       }
     ]
+  },
+  "approach": {
+    "subtitle": "approach",
+    "headline": {
+      "part1": "Our",
+      "part2": " Approach"
+    },
+    "items": [
+      {
+        "title": "Discreet",
+        "description": "We value confidentiality, trust, and lasting relationships."
+      },
+      {
+        "title": "Independent",
+        "description": "We act with objectivity and a long-term perspective."
+      },
+      {
+        "title": "Strategic",
+        "description": "We focus on opportunities that create sustainable economic and societal value."
+      }
+    ]
   }
 }
