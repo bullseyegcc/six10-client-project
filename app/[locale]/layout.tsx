@@ -31,7 +31,9 @@ export default async function LocaleLayout({
       lang={locale}
       className={`${helveticaNowDisplay.variable} h-full antialiased`}
     >
-      <body className="min-h-full font-sans">{children}</body>
+      <body className={`${helveticaNowDisplay.className} min-h-full`}>
+        {children}
+      </body>
     </html>
   );
 }

@@ -105,6 +105,7 @@ const helveticaNowDisplay = localFont({
   ],
   variable: "--font-helvetica-now-display",
   display: "swap",
+  fallback: ["Arial", "Helvetica", "sans-serif"],
 });
 
 export default helveticaNowDisplay;
