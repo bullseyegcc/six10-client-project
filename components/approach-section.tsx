@@ -11,7 +11,7 @@ type ApproachCardProps = {
 
 function ApproachCard({ title, description }: ApproachCardProps) {
   return (
-    <article className="group relative flex min-h-[316px] flex-col overflow-hidden bg-white px-7 pb-10 pt-8 text-[#1a2241] transition-[min-height,background-color,color] duration-500 ease-out hover:z-10 hover:min-h-[420px] hover:bg-[#1a2241] hover:text-white sm:px-8 sm:pt-10 md:hover:min-h-[552px]">
+    <article className="group relative flex h-[316px] flex-col overflow-hidden bg-white px-7 pb-10 pt-8 text-[#1a2241] transition-[height,background-color,color] duration-500 ease-out hover:z-10 hover:bg-[#1a2241] hover:text-white sm:px-8 sm:pt-10 md:hover:h-[552px]">
       <Image
         src="/subtitle-logo.png"
         alt=""
@@ -21,7 +21,7 @@ function ApproachCard({ title, description }: ApproachCardProps) {
         className="h-[23px] w-[23px] shrink-0 opacity-70 transition-opacity duration-300 group-hover:opacity-0"
       />
 
-      <div className="relative z-10 mt-16 transition-transform duration-500 group-hover:mt-8 sm:mt-20 sm:group-hover:mt-10">
+      <div className="relative z-10 mt-16 sm:mt-20">
         <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 group-hover:text-white sm:text-[44px]">
           {title}
         </h3>
@@ -63,7 +63,7 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 md:items-start">
+        <div className="grid grid-cols-1 md:h-[552px] md:grid-cols-3 md:items-end">
           {approach.items.map((item) => (
             <ApproachCard
               key={item.title}
