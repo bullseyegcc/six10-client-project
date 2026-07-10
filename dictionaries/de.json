@@ -1,0 +1,15 @@
+{
+  "common": {
+    "logoAlt": "[DE] SIX10 Logo",
+    "menuLabel": "[DE] Menu"
+  },
+  "hero": {
+    "headline": {
+      "part1": "[DE] Building the Foundations",
+      "part2": "[DE] of a",
+      "part3": "[DE] Resilient Future."
+    },
+    "description": "[DE] SIX10 Strategic Group AG is a Swiss-based strategic advisory and project development platform focused on resilience, infrastructure, real assets, and long-term value creation.",
+    "cta": "[DE] REACH US"
+  }
+}
