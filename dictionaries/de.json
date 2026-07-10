@@ -66,5 +66,57 @@
         "description": "[DE] We focus on opportunities that create sustainable economic and societal value."
       }
     ]
+  },
+  "focus": {
+    "subtitle": "[DE] focus",
+    "headline": {
+      "part1": "[DE] Areas ",
+      "part2": "[DE] of Focus"
+    },
+    "items": [
+      { "title": "[DE] Resilience", "number": "01" },
+      { "title": "[DE] Infrastructure and Technology", "number": "02" },
+      { "title": "[DE] Real Assets", "number": "03" },
+      { "title": "[DE] Industrial Development", "number": "04" },
+      { "title": "[DE] Future-Proof Technologies", "number": "05" },
+      { "title": "[DE] Sustainable Growth", "number": "06" },
+      { "title": "[DE] Long-Term Value Creation & Supply-Chains", "number": "07" },
+      { "title": "[DE] International Partnerships", "number": "08" }
+    ]
+  },
+  "presence": {
+    "subtitle": "[DE] presence",
+    "headline": {
+      "part1": "[DE] Based in ",
+      "part2": "[DE] Switzerland. Connected Internationally."
+    },
+    "description": "[DE] From our base in Switzerland, we work with a trusted network of partners, experts, investors, and industry leaders across the world.",
+    "mapAlt": "[DE] Global presence map centered on Switzerland"
+  },
+  "footer": {
+    "addressLabel": "[DE] Address",
+    "addressLines": [
+      "[DE] SIX10 Strategic Group AG",
+      "[DE] General-Guisan-Strasse 6",
+      "[DE] 6300 Zug"
+    ],
+    "contactLabel": "[DE] Contact",
+    "phone": "+41 41 *** *0 00",
+    "email": "info@six10.ch",
+    "form": {
+      "headline": {
+        "part1": "[DE] Contact ",
+        "part2": "[DE] us"
+      },
+      "nameLabel": "[DE] Name",
+      "namePlaceholder": "[DE] Enter your full name",
+      "phoneLabel": "[DE] Phone Number",
+      "phonePlaceholder": "[DE] +1 (555) 000-0000",
+      "emailLabel": "[DE] Email Address",
+      "emailPlaceholder": "[DE] email@company.com",
+      "messageLabel": "[DE] Message",
+      "messagePlaceholder": "[DE] Tell us about your project or inquiry...",
+      "submit": "[DE] Send Message"
+    }
   }
 }

@@ -66,5 +66,57 @@
         "description": "We focus on opportunities that create sustainable economic and societal value."
       }
     ]
+  },
+  "focus": {
+    "subtitle": "focus",
+    "headline": {
+      "part1": "Areas ",
+      "part2": "of Focus"
+    },
+    "items": [
+      { "title": "Resilience", "number": "01" },
+      { "title": "Infrastructure and Technology", "number": "02" },
+      { "title": "Real Assets", "number": "03" },
+      { "title": "Industrial Development", "number": "04" },
+      { "title": "Future-Proof Technologies", "number": "05" },
+      { "title": "Sustainable Growth", "number": "06" },
+      { "title": "Long-Term Value Creation & Supply-Chains", "number": "07" },
+      { "title": "International Partnerships", "number": "08" }
+    ]
+  },
+  "presence": {
+    "subtitle": "presence",
+    "headline": {
+      "part1": "Based in ",
+      "part2": "Switzerland. Connected Internationally."
+    },
+    "description": "From our base in Switzerland, we work with a trusted network of partners, experts, investors, and industry leaders across the world.",
+    "mapAlt": "Global presence map centered on Switzerland"
+  },
+  "footer": {
+    "addressLabel": "Address",
+    "addressLines": [
+      "SIX10 Strategic Group AG",
+      "General-Guisan-Strasse 6",
+      "6300 Zug"
+    ],
+    "contactLabel": "Contact",
+    "phone": "+41 41 *** *0 00",
+    "email": "info@six10.ch",
+    "form": {
+      "headline": {
+        "part1": "Contact ",
+        "part2": "us"
+      },
+      "nameLabel": "Name",
+      "namePlaceholder": "Enter your full name",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "+1 (555) 000-0000",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "email@company.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us about your project or inquiry...",
+      "submit": "Send Message"
+    }
   }
 }
