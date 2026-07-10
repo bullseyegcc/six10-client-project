@@ -25,7 +25,7 @@ function ApproachCard({ title, description }: ApproachCardProps) {
         <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 group-hover:text-white sm:text-[44px]">
           {title}
         </h3>
-        <p className="mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] text-[#757575] transition-colors duration-300 group-hover:text-white sm:text-2xl sm:leading-8">
+        <p className="mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] text-[#757575] transition-colors duration-300 group-hover:text-white sm:text-2xl sm:leading-8 sm:min-h-24">
           {description}
         </p>
       </div>
