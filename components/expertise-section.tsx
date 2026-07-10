@@ -1,15 +1,13 @@
-import Image from "next/image";
-
 import type { Dictionary } from "@/get-dictionary";
 
 import { SectionSubtitle } from "./section-subtitle";
 
 const EXPERTISE_IMAGES = [
-  "/expertise/Frame 39671.png",
-  "/expertise/resilience.png",
-  "/expertise/project-dev.png",
-  "/expertise/project-strategic.png",
-  "/expertise/principal.png",
+  "/expertise/strategic-advisory.gif",
+  "/expertise/resilience.gif",
+  "/expertise/project-partner.gif",
+  "/expertise/strategic-projects.gif",
+  "/expertise/principal-investment.gif",
 ] as const;
 
 type ExpertiseItemProps = {
@@ -41,13 +39,17 @@ function ExpertiseItem({
         </div>
 
         <div className="flex flex-col items-end">
-          <div className="relative mb-6 h-[200px] w-full max-w-[416px] sm:h-[240px]">
-            <Image
+          <div className="mb-6 flex h-[200px] w-full max-w-[416px] items-center justify-end sm:h-[240px]">
+            <img
               src={imageSrc}
               alt=""
-              fill
-              className="object-contain object-right mix-blend-hard-light"
-              sizes="(max-width: 768px) 100vw, 416px"
+              aria-hidden
+              className={`h-full w-full object-contain object-center ${
+                imageSrc.includes("resilience.gif")
+                  ? " mix-blend-hard-light"
+                  : ""
+              } ${imageSrc.includes("strategic-advisory.gif") ? "mr-7" : ""}
+               `}
             />
           </div>
           <p className="max-w-[416px] text-lg leading-7 text-[#666] sm:text-xl">
