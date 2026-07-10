@@ -10,14 +10,14 @@ export function HeroSection({ dictionary }: HeroSectionProps) {
   const { common, hero } = dictionary;
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#0a1428]">
+    <section className="relative min-h-screen overflow-hidden bg-black">
       <div className="pointer-events-none absolute inset-0">
         <video
           autoPlay
           muted
           loop
           playsInline
-          className="absolute inset-0 h-full w-full object-cover object-[70%_center] opacity-90"
+          className="absolute bottom-0 right-0 h-[65vh] w-[85vw] object-cover object-right-bottom opacity-90 sm:h-[70vh] sm:w-[70vw] lg:h-[80vh] lg:w-[55vw] lg:scale-120 lg:left-2/4"
           aria-hidden
         >
           <source src="/hero-video.mp4" type="video/mp4" />

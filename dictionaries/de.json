@@ -11,5 +11,9 @@
     },
     "description": "[DE] SIX10 Strategic Group AG is a Swiss-based strategic advisory and project development platform focused on resilience, infrastructure, real assets, and long-term value creation.",
     "cta": "[DE] REACH US"
+  },
+  "about": {
+    "subtitle": "[DE] about us",
+    "description": "[DE] We work with infrastructure developers, asset owners, investors, industrial partners, and institutional stakeholders to identify opportunities, structure partnerships, and support the execution of global strategic projects."
   }
 }
