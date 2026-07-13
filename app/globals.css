@@ -17,3 +17,27 @@ body {
   color: var(--foreground);
   font-family: var(--font-helvetica-now-display), ui-sans-serif, sans-serif;
 }
+
+@keyframes focus-row-in {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.focus-row-enter {
+  animation: focus-row-in 0.55s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-row-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
