@@ -14,7 +14,7 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
 
   return (
     <section className="relative overflow-hidden bg-[#f8f9fa]">
-      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 py-20 md:px-12 md:py-28 lg:px-16 lg:py-32">
+      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 py-20 md:px-12 md:py-28 lg:px-16 lg:py-60 border">
         <div className="max-w-xl">
           <ScrollReveal>
             <SectionSubtitle label={presence.subtitle} variant="large" />
@@ -46,7 +46,7 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
           alt={presence.mapAlt}
           width={1189}
           height={902}
-          className="gentle-float h-auto w-full max-w-[860px] object-contain object-right opacity-90 lg:max-w-none lg:w-full lg:translate-x-[12%]"
+          className="gentle-float h-auto w-full max-w-[860px] object-contain object-right opacity-90 lg:max-w-none lg:w-full lg:translate-x-[0%]"
           sizes="(max-width: 1024px) 100vw, 60vw"
         />
       </ScrollReveal>

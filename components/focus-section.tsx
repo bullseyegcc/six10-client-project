@@ -21,9 +21,16 @@ type FocusItemProps = {
   number: string;
   iconSrc: string;
   index: number;
+  isLast?: boolean;
 };
 
-function FocusItem({ title, number, iconSrc, index }: FocusItemProps) {
+function FocusItem({
+  title,
+  number,
+  iconSrc,
+  index,
+  isLast = false,
+}: FocusItemProps) {
   return (
     <ScrollReveal
       as="li"
@@ -37,7 +44,9 @@ function FocusItem({ title, number, iconSrc, index }: FocusItemProps) {
         width={60}
         height={60}
         aria-hidden
-        className="h-[60px] w-[60px] shrink-0 transition-all duration-300 ease-out group-hover:scale-110 group-hover:brightness-0 group-hover:invert"
+        className={`h-[60px] w-[60px] shrink-0 transition-all duration-300 ease-out group-hover:scale-110 ${
+          isLast ? "" : "group-hover:brightness-0 group-hover:invert"
+        }`}
       />
       <p className="flex-1 text-xl font-light leading-tight tracking-[-0.01em] text-black transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:text-white sm:text-[28px] sm:leading-[42px]">
         {title}
@@ -78,6 +87,7 @@ export function FocusSection({ dictionary }: FocusSectionProps) {
                   number={item.number}
                   iconSrc={FOCUS_ICONS[index]}
                   index={index}
+                  isLast={index === focus.items.length - 1}
                 />
               ))}
             </ul>
