@@ -19,7 +19,7 @@ export function AboutSection({ dictionary }: AboutSectionProps) {
           </ScrollReveal>
 
           <ScrollReveal delay={120}>
-            <p className="max-w-3xl text-2xl font-normal leading-[1.45] text-[#1a2241] sm:text-3xl lg:text-[2rem] lg:leading-[1.5]">
+            <p className="max-w-3xl text-2xl font-light leading-[1.45] text-[#1a2241] sm:text-3xl lg:text-[2.2rem] lg:leading-[1.5]">
               {about.description}
             </p>
           </ScrollReveal>

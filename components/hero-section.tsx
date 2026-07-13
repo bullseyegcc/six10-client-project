@@ -18,7 +18,7 @@ export function HeroSection({ dictionary }: HeroSectionProps) {
           muted
           loop
           playsInline
-          className="hero-video-enter absolute top-120 right-0 h-[65vh] w-[85vw] object-cover object-right-bottom opacity-200 sm:h-[70vh] sm:w-[70vw] lg:left-[70%] lg:h-[80vh] lg:w-[55vw] lg:scale-200 saturate-[0%]"
+          className="hero-video-enter absolute top-120 right-0 h-[65vh] w-[85vw] object-cover object-right-bottom opacity-200 sm:h-[70vh] sm:w-[70vw] lg:top-[40%] lg:left-[45%] lg:h-[120vh] lg:w-[96vw] lg:scale-150 saturate-[0%]"
           aria-hidden
         >
           <source src="/hero-video.mp4" type="video/mp4" />

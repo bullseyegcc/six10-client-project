@@ -25,7 +25,7 @@ export function HeroAnimatedContent({
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
+      "(prefers-reduced-motion: reduce)"
     ).matches;
 
     if (prefersReducedMotion) {
@@ -35,13 +35,13 @@ export function HeroAnimatedContent({
 
     const timer = window.setTimeout(
       () => setAsideVisible(true),
-      ASIDE_DELAY_MS,
+      ASIDE_DELAY_MS
     );
     return () => window.clearTimeout(timer);
   }, []);
 
   return (
-    <div className="grid items-end gap-12 lg:grid-cols-2 lg:gap-16">
+    <div className="grid items-end gap-12 lg:grid-cols-2 lg:gap-12">
       <HeroRevealHeadline
         parts={[
           { text: headline.part1, className: "text-white" },
@@ -51,19 +51,17 @@ export function HeroAnimatedContent({
       />
 
       <div
-        className={`flex max-w-md flex-col items-start gap-8 transition-all duration-700 ease-out lg:ml-auto lg:pb-4 ${
-          asideVisible
-            ? "translate-y-0 opacity-100"
-            : "translate-y-5 opacity-0"
+        className={`flex max-w-sm flex-col items-start gap-8 transition-all duration-700 ease-out lg:ml-auto lg:pb-10 ${
+          asideVisible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
         }`}
       >
-        <p className="text-sm leading-relaxed text-white/90 sm:text-base">
+        <p className="text-sm leading-relaxed text-white sm:text-xl">
           {description}
         </p>
 
         <a
           href="#contact"
-          className="inline-flex items-center gap-3 bg-white px-6 py-3 text-xs font-semibold tracking-[0.2em] text-[#0a1428] transition-all duration-300 hover:translate-x-0.5 hover:opacity-90 sm:text-sm"
+          className="inline-flex items-center gap-3 bg-white px-9 py-5 text-xs font-normal tracking-[0.2em] text-[#0a1428] transition-all duration-300 hover:translate-x-0.5 hover:opacity-90 sm:text-sm"
         >
           {cta}
           <span aria-hidden className="text-base leading-none">
