@@ -11,6 +11,8 @@ const EXPERTISE_IMAGES = [
   "/expertise/principal-investment.gif",
 ] as const;
 
+const GREY_BG_BLEND_IMAGES = new Set<string>(["/expertise/resilience.gif"]);
+
 type ExpertiseItemProps = {
   title: string;
   description: string;
@@ -43,17 +45,20 @@ function ExpertiseItem({
           </div>
 
           <div className="flex flex-col items-end">
-            <div className="mb-6 flex h-[200px] w-full max-w-[416px] items-center justify-end sm:h-[240px]">
+            <div
+              className={`mb-6 flex h-[200px] w-full max-w-[416px] items-center justify-end sm:h-[240px] ${
+                GREY_BG_BLEND_IMAGES.has(imageSrc) ? "isolate bg-white" : ""
+              }`}
+            >
               <img
                 src={imageSrc}
                 alt=""
                 aria-hidden
                 className={`h-full w-full object-contain object-center transition-transform duration-500 ease-out hover:scale-[1.03] ${
-                  imageSrc.includes("resilience.gif")
-                    ? " mix-blend-hard-light"
+                  GREY_BG_BLEND_IMAGES.has(imageSrc)
+                    ? "mix-blend-hard-light"
                     : ""
-                } ${imageSrc.includes("strategic-advisory.gif") ? "mr-7" : ""}
-               `}
+                } ${imageSrc.includes("strategic-advisory.gif") ? "mr-7" : ""}`}
               />
             </div>
             <p className="max-w-[416px] text-lg leading-7 text-[#666] sm:text-xl">
