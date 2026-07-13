@@ -77,14 +77,17 @@ body {
   }
 }
 
-@keyframes cursor-blink {
-  0%,
-  100% {
-    opacity: 1;
+@keyframes hero-word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.45em);
+    filter: blur(8px);
   }
 
-  50% {
-    opacity: 0;
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
   }
 }
 
@@ -100,15 +103,23 @@ body {
   animation: gentle-float 6s ease-in-out infinite;
 }
 
-.typewriter-cursor {
-  animation: cursor-blink 0.9s step-end infinite;
+.hero-word-pending {
+  opacity: 0;
+}
+
+.hero-word-enter {
+  animation: hero-word-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .header-enter,
   .hero-video-enter,
   .gentle-float,
-  .typewriter-cursor {
+  .hero-word-enter {
     animation: none;
+  }
+
+  .hero-word-pending {
+    opacity: 1;
   }
 }

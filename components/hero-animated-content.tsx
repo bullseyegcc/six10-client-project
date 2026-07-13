@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-import { HeroTypewriterHeadline } from "./hero-typewriter-headline";
+import { HeroRevealHeadline } from "./hero-reveal-headline";
 
 type HeroAnimatedContentProps = {
   headline: {
@@ -14,12 +14,13 @@ type HeroAnimatedContentProps = {
   cta: string;
 };
 
+const ASIDE_DELAY_MS = 380;
+
 export function HeroAnimatedContent({
   headline,
   description,
   cta,
 }: HeroAnimatedContentProps) {
-  const [headlineDone, setHeadlineDone] = useState(false);
   const [asideVisible, setAsideVisible] = useState(false);
 
   useEffect(() => {
@@ -28,33 +29,32 @@ export function HeroAnimatedContent({
     ).matches;
 
     if (prefersReducedMotion) {
-      setHeadlineDone(true);
       setAsideVisible(true);
       return;
     }
 
-    if (!headlineDone) return;
-
-    const timer = window.setTimeout(() => setAsideVisible(true), 120);
+    const timer = window.setTimeout(
+      () => setAsideVisible(true),
+      ASIDE_DELAY_MS,
+    );
     return () => window.clearTimeout(timer);
-  }, [headlineDone]);
+  }, []);
 
   return (
     <div className="grid items-end gap-12 lg:grid-cols-2 lg:gap-16">
-      <HeroTypewriterHeadline
+      <HeroRevealHeadline
         parts={[
           { text: headline.part1, className: "text-white" },
           { text: headline.part2, className: "text-[#8b9bb4]" },
           { text: headline.part3, className: "text-[#8b9bb4]" },
         ]}
-        onComplete={() => setHeadlineDone(true)}
       />
 
       <div
         className={`flex max-w-md flex-col items-start gap-8 transition-all duration-700 ease-out lg:ml-auto lg:pb-4 ${
           asideVisible
             ? "translate-y-0 opacity-100"
-            : "translate-y-6 opacity-0"
+            : "translate-y-5 opacity-0"
         }`}
       >
         <p className="text-sm leading-relaxed text-white/90 sm:text-base">
