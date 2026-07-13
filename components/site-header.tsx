@@ -7,7 +7,7 @@ type SiteHeaderProps = {
 
 export function SiteHeader({ logoAlt, menuLabel }: SiteHeaderProps) {
   return (
-    <header className="absolute inset-x-0 top-0 z-20 bg-[#1A2241]">
+    <header className="header-enter absolute inset-x-0 top-0 z-20 bg-[#1A2241]">
       <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between px-6 py-4 md:px-12 lg:px-16">
         <Image
           src="/six10-logo.png"

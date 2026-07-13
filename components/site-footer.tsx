@@ -2,6 +2,8 @@ import Image from "next/image";
 
 import type { Dictionary } from "@/get-dictionary";
 
+import { ScrollReveal } from "./scroll-reveal";
+
 type SiteFooterProps = {
   dictionary: Dictionary;
 };
@@ -58,7 +60,7 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
       </div>
 
       <div className="relative mx-auto grid w-full max-w-[1440px] gap-12 px-6 py-16 md:px-12 md:py-20 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-24">
-        <div className="flex flex-col gap-10 lg:gap-12">
+        <ScrollReveal className="flex flex-col gap-10 lg:gap-12">
           <div className="relative h-10 w-[161px] shrink-0 md:h-14 md:w-[225px]">
             <Image
               src="/footer/six10-logo-footer.png"
@@ -69,50 +71,55 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
             />
           </div>
 
-          <div>
-            <p className="text-xl font-medium uppercase tracking-[0.06em] text-white/60">
-              {footer.addressLabel}
-            </p>
-            <div className="mt-4 flex gap-2">
-              <span aria-hidden className="mt-2 h-3 w-3 shrink-0 bg-white" />
-              <address className="not-italic text-xl leading-[30px] text-white/80 sm:text-2xl">
-                {footer.addressLines.map((line) => (
-                  <span key={line} className="block">
-                    {line}
-                  </span>
-                ))}
-              </address>
-            </div>
-          </div>
-
-          <div>
-            <p className="text-xl font-medium uppercase tracking-[0.06em] text-white/60">
-              {footer.contactLabel}
-            </p>
-            <div className="mt-6 flex flex-col gap-3">
-              <div className="flex items-center gap-2">
-                <span aria-hidden className="h-3 w-3 shrink-0 bg-white" />
-                <a
-                  href={`tel:${footer.phone.replace(/\s/g, "")}`}
-                  className="text-xl text-white/80 transition-opacity hover:opacity-80 sm:text-2xl"
-                >
-                  {footer.phone}
-                </a>
-              </div>
-              <div className="flex items-center gap-2">
-                <span aria-hidden className="h-3 w-3 shrink-0 bg-white" />
-                <a
-                  href={`mailto:${footer.email}`}
-                  className="text-xl text-white/80 transition-opacity hover:opacity-80 sm:text-2xl"
-                >
-                  {footer.email}
-                </a>
+          <ScrollReveal delay={80}>
+            <div>
+              <p className="text-xl font-medium uppercase tracking-[0.06em] text-white/60">
+                {footer.addressLabel}
+              </p>
+              <div className="mt-4 flex gap-2">
+                <span aria-hidden className="mt-2 h-3 w-3 shrink-0 bg-white" />
+                <address className="not-italic text-xl leading-[30px] text-white/80 sm:text-2xl">
+                  {footer.addressLines.map((line) => (
+                    <span key={line} className="block">
+                      {line}
+                    </span>
+                  ))}
+                </address>
               </div>
             </div>
-          </div>
-        </div>
+          </ScrollReveal>
 
-        <div className="relative bg-white px-6 py-8 sm:px-8 sm:py-10">
+          <ScrollReveal delay={140}>
+            <div>
+              <p className="text-xl font-medium uppercase tracking-[0.06em] text-white/60">
+                {footer.contactLabel}
+              </p>
+              <div className="mt-6 flex flex-col gap-3">
+                <div className="flex items-center gap-2">
+                  <span aria-hidden className="h-3 w-3 shrink-0 bg-white" />
+                  <a
+                    href={`tel:${footer.phone.replace(/\s/g, "")}`}
+                    className="text-xl text-white/80 transition-opacity hover:opacity-80 sm:text-2xl"
+                  >
+                    {footer.phone}
+                  </a>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span aria-hidden className="h-3 w-3 shrink-0 bg-white" />
+                  <a
+                    href={`mailto:${footer.email}`}
+                    className="text-xl text-white/80 transition-opacity hover:opacity-80 sm:text-2xl"
+                  >
+                    {footer.email}
+                  </a>
+                </div>
+              </div>
+            </div>
+          </ScrollReveal>
+        </ScrollReveal>
+
+        <ScrollReveal direction="right" delay={100}>
+          <div className="relative bg-white px-6 py-8 sm:px-8 sm:py-10">
           <div className="pointer-events-none absolute right-6 top-6 opacity-20 sm:right-8 sm:top-8">
             <Image
               src="/subtitle-logo.png"
@@ -167,7 +174,8 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
               </span>
             </button>
           </form>
-        </div>
+          </div>
+        </ScrollReveal>
       </div>
     </footer>
   );

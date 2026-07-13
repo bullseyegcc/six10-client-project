@@ -2,45 +2,49 @@ import Image from "next/image";
 
 import type { Dictionary } from "@/get-dictionary";
 
+import { ScrollReveal } from "./scroll-reveal";
 import { SectionSubtitle } from "./section-subtitle";
 
 type ApproachCardProps = {
   title: string;
   description: string;
+  index: number;
 };
 
-function ApproachCard({ title, description }: ApproachCardProps) {
+function ApproachCard({ title, description, index }: ApproachCardProps) {
   return (
-    <article className="group relative flex h-[316px] flex-col overflow-hidden bg-white px-7 pb-10 pt-8 text-[#1a2241] transition-[height,background-color,color] duration-500 ease-out hover:z-10 hover:bg-[#1a2241] hover:text-white sm:px-8 sm:pt-10 md:hover:h-[552px]">
-      <Image
-        src="/subtitle-logo.png"
-        alt=""
-        width={23}
-        height={23}
-        aria-hidden
-        className="h-[23px] w-[23px] shrink-0 opacity-70 transition-opacity duration-300 group-hover:opacity-0"
-      />
-
-      <div className="relative z-10 mt-16 sm:mt-20">
-        <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 group-hover:text-white sm:text-[44px]">
-          {title}
-        </h3>
-        <p className="mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] text-[#757575] transition-colors duration-300 group-hover:text-white sm:text-2xl sm:leading-8 sm:min-h-24">
-          {description}
-        </p>
-      </div>
-
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-0 opacity-0 transition-all duration-500 group-hover:h-[140px] group-hover:opacity-100 sm:group-hover:h-[180px]">
+    <ScrollReveal delay={index * 100} direction="up">
+      <article className="group relative flex h-[316px] flex-col overflow-hidden bg-white px-7 pb-10 pt-8 text-[#1a2241] transition-[height,background-color,color] duration-500 ease-out hover:z-10 hover:bg-[#1a2241] hover:text-white sm:px-8 sm:pt-10 md:hover:h-[552px]">
         <Image
-          src="/approach/pebbles.png"
+          src="/subtitle-logo.png"
           alt=""
-          fill
+          width={23}
+          height={23}
           aria-hidden
-          className="object-contain object-bottom"
-          sizes="(max-width: 768px) 100vw, 33vw"
+          className="h-[23px] w-[23px] shrink-0 opacity-70 transition-opacity duration-300 group-hover:opacity-0"
         />
-      </div>
-    </article>
+
+        <div className="relative z-10 mt-16 sm:mt-20">
+          <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 group-hover:text-white sm:text-[44px]">
+            {title}
+          </h3>
+          <p className="mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] text-[#757575] transition-colors duration-300 group-hover:text-white sm:min-h-24 sm:text-2xl sm:leading-8">
+            {description}
+          </p>
+        </div>
+
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-0 opacity-0 transition-all duration-500 group-hover:h-[140px] group-hover:opacity-100 sm:group-hover:h-[180px]">
+          <Image
+            src="/approach/pebbles.png"
+            alt=""
+            fill
+            aria-hidden
+            className="object-contain object-bottom"
+            sizes="(max-width: 768px) 100vw, 33vw"
+          />
+        </div>
+      </article>
+    </ScrollReveal>
   );
 }
 
@@ -54,26 +58,29 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
   return (
     <section className="bg-[#efefef]">
       <div className="mx-auto w-full max-w-[1440px] px-6 pb-20 pt-20 md:px-12 md:pb-28 md:pt-28 lg:px-16 lg:pb-32 lg:pt-32">
-        <div className="mb-12 max-w-[367px] lg:mb-16">
+        <ScrollReveal className="mb-12 max-w-[367px] lg:mb-16">
           <SectionSubtitle label={approach.subtitle} variant="large" />
 
           <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] sm:text-6xl sm:leading-[74px]">
             <span className="text-[#ababab]">{approach.headline.part1}</span>
             <span className="text-[#1a2241]">{approach.headline.part2}</span>
           </h2>
-        </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 md:h-[552px] md:grid-cols-3 md:items-end">
-          {approach.items.map((item) => (
+          {approach.items.map((item, index) => (
             <ApproachCard
               key={item.title}
               title={item.title}
               description={item.description}
+              index={index}
             />
           ))}
         </div>
 
-        <div className="mt-16 border-b border-[#1a2241]/20 md:mt-20" />
+        <ScrollReveal delay={200}>
+          <div className="mt-16 border-b border-[#1a2241]/20 md:mt-20" />
+        </ScrollReveal>
       </div>
     </section>
   );

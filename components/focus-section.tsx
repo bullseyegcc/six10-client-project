@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import type { Dictionary } from "@/get-dictionary";
 
+import { ScrollReveal } from "./scroll-reveal";
 import { SectionSubtitle } from "./section-subtitle";
 
 const FOCUS_ICONS = [
@@ -24,9 +25,11 @@ type FocusItemProps = {
 
 function FocusItem({ title, number, iconSrc, index }: FocusItemProps) {
   return (
-    <li
-      className="focus-row-enter group flex min-h-[100px] cursor-pointer items-center gap-6 border-b border-[#e2e2e2] px-6 py-6 transition-all duration-300 ease-out hover:bg-[#1a2241] sm:min-h-[140px] sm:gap-8 sm:px-10"
-      style={{ animationDelay: `${index * 70}ms` }}
+    <ScrollReveal
+      as="li"
+      delay={index * 60}
+      direction="left"
+      className="group flex min-h-[100px] cursor-pointer items-center gap-6 border-b border-[#e2e2e2] px-6 py-6 transition-all duration-300 ease-out hover:bg-[#1a2241] sm:min-h-[140px] sm:gap-8 sm:px-10"
     >
       <Image
         src={iconSrc}
@@ -42,7 +45,7 @@ function FocusItem({ title, number, iconSrc, index }: FocusItemProps) {
       <span className="shrink-0 text-base text-black/20 transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:text-white/50">
         {number}
       </span>
-    </li>
+    </ScrollReveal>
   );
 }
 
@@ -57,14 +60,14 @@ export function FocusSection({ dictionary }: FocusSectionProps) {
     <section className="bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 py-20 md:px-12 md:py-28 lg:px-16 lg:py-32">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
-          <div className="focus-row-enter">
+          <ScrollReveal>
             <SectionSubtitle label={focus.subtitle} variant="large" />
 
             <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] sm:text-6xl sm:leading-[74px]">
               <span className="text-[#ababab]">{focus.headline.part1}</span>
               <span className="text-black">{focus.headline.part2}</span>
             </h2>
-          </div>
+          </ScrollReveal>
 
           <div className="border-l-2 border-[#e2e2e2]">
             <ul>
