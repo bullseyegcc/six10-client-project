@@ -32,7 +32,11 @@ function ContactField({
           className={`${inputClassName} min-h-[82px] resize-none`}
         />
       ) : (
-        <input type={type} placeholder={placeholder} className={inputClassName} />
+        <input
+          type={type}
+          placeholder={placeholder}
+          className={inputClassName}
+        />
       )}
     </label>
   );
@@ -55,13 +59,15 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
 
       <div className="relative mx-auto grid w-full max-w-[1440px] gap-12 px-6 py-16 md:px-12 md:py-20 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-24">
         <div className="flex flex-col gap-10 lg:gap-12">
-          <Image
-            src="/footer/logo-white.png"
-            alt={common.logoAlt}
-            width={234}
-            height={58}
-            className="h-10 w-auto md:h-14"
-          />
+          <div className="relative h-10 w-[161px] shrink-0 md:h-14 md:w-[225px]">
+            <Image
+              src="/footer/six10-logo-footer.png"
+              alt={common.logoAlt}
+              fill
+              className="object-contain object-left"
+              sizes="225px"
+            />
+          </div>
 
           <div>
             <p className="text-xl font-medium uppercase tracking-[0.06em] text-white/60">
@@ -119,7 +125,9 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
 
           <div className="border-b border-dashed border-[#bcbcbc] pb-5">
             <h2 className="text-4xl font-medium leading-tight tracking-[-0.028em] sm:text-[48px] sm:leading-[74px]">
-              <span className="text-[#1a2241]">{footer.form.headline.part1}</span>
+              <span className="text-[#1a2241]">
+                {footer.form.headline.part1}
+              </span>
               <span className="text-[#bbb]">{footer.form.headline.part2}</span>
             </h2>
           </div>

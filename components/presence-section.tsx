@@ -28,14 +28,14 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
             </p>
           </div>
 
-          <div className="relative flex min-h-[360px] items-center justify-center lg:min-h-[520px]">
+          <div className="relative flex min-h-[360px] items-center justify-end overflow-visible lg:min-h-[560px]">
             <Image
-              src="/presence/globe-map.png"
+              src="/presence/CTA-Globe.png"
               alt={presence.mapAlt}
-              width={1129}
-              height={1033}
-              className="h-auto w-full max-w-[720px] object-contain opacity-90"
-              sizes="(max-width: 1024px) 100vw, 50vw"
+              width={1189}
+              height={902}
+              className="ml-auto h-auto w-full max-w-[860px] object-contain object-right opacity-90 lg:max-w-[980px] lg:translate-x-6"
+              sizes="(max-width: 1024px) 100vw, 55vw"
             />
           </div>
         </div>
