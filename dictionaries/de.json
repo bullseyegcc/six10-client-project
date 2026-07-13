@@ -1,122 +1,122 @@
 {
   "common": {
-    "logoAlt": "[DE] SIX10 Logo",
-    "menuLabel": "[DE] Menu"
+    "logoAlt": "SIX10 Logo",
+    "menuLabel": "Menü"
   },
   "hero": {
     "headline": {
-      "part1": "[DE] Building the Foundations",
-      "part2": "[DE] of a",
-      "part3": "[DE] Resilient Future."
+      "part1": "Resilienz gestalten.",
+      "part2": "Zukunft",
+      "part3": "sichern."
     },
-    "description": "[DE] SIX10 Strategic Group AG is a Swiss-based strategic advisory and project development platform focused on resilience, infrastructure, real assets, and long-term value creation.",
-    "cta": "[DE] REACH US"
+    "description": "SIX10 Strategic Group AG ist ein Schweizer Unternehmen für strategische Beratung, Projektentwicklung und Investitionen.",
+    "cta": "Erreich uns"
   },
   "about": {
-    "subtitle": "[DE] about us",
-    "description": "[DE] We work with infrastructure developers, asset owners, investors, industrial partners, and institutional stakeholders to identify opportunities, structure partnerships, and support the execution of global strategic projects."
+    "subtitle": "über uns",
+    "description": "Wir unterstützen Unternehmen, Investoren und Projektpartner dabei, Chancen zu identifizieren, Partnerschaften zu strukturieren und langfristige Projekte mit nachhaltigem wirtschaftlichem Potenzial voranzubringen."
   },
   "expertise": {
-    "subtitle": "[DE] expertise",
+    "subtitle": "Sachverstand",
     "headline": {
-      "part1": "[DE] What We ",
-      "part2": "[DE] Do"
+      "part1": "Was wir ",
+      "part2": "tun"
     },
-    "cta": "[DE] REACH US",
+    "cta": "Erreich uns",
     "items": [
       {
-        "title": "[DE] Strategic advisory",
-        "description": "[DE] Supporting decision-makers with market intelligence, strategic planning, international business development, and cross-border opportunities."
+        "title": "Strategische Beratung",
+        "description": "Unterstützung von Unternehmen, Investoren und Projektträgern in den Bereichen Strategie, Marktanalyse, Geschäftsentwicklung und grenzüberschreitende Kooperationen."
       },
       {
-        "title": "[DE] Resilience & Infrastructure",
-        "description": "[DE] Supporting the development of resilient infrastructure and technologies, long-term sustainability initiatives, and projects designed to enhance operational continuity and future readiness."
+        "title": "Projektentwicklung",
+        "description": "Identifikation, Bewertung und Weiterentwicklung von Projekten mit langfristigem Wertschöpfungspotenzial durch strukturierte Partnerschaften und gezielte Zusammenarbeit."
       },
       {
-        "title": "[DE] Project Development & Partnerships",
-        "description": "[DE] Bringing together expertise, capital, and execution partners to advance complex projects and strategic initiatives."
+        "title": "Infrastruktur & Entwicklung",
+        "description": "Begleitung von Initiativen im Bereich Infrastruktur, nachhaltige Entwicklung und langfristige wirtschaftliche Wertschöpfung."
       },
       {
-        "title": "[DE] Strategic Projects",
-        "description": "[DE] Identifying and supporting opportunities involving infrastructure, industrial capabilities, real assets, and essential supply chain security."
+        "title": "Internationale Partnerschaften",
+        "description": "Vernetzung von Expertise, Kapital und Geschäftsmöglichkeiten zwischen der Schweiz und der Welt."
       },
       {
-        "title": "[DE] Principal Investments",
-        "description": "[DE] We selectively invest our own capital in opportunities aligned with our long-term vision for resilience, security, infrastructure, and sustainable value creation."
+        "title": "Eigeninvestitionen",
+        "description": "Selektive Investitionen von Eigenkapital in Projekte und Partnerschaften, die mit unseren langfristigen Interessengebieten und unserer strategischen Ausrichtung übereinstimmen."
       }
     ]
   },
   "approach": {
-    "subtitle": "[DE] approach",
+    "subtitle": "Verfahren",
     "headline": {
-      "part1": "[DE] Our",
-      "part2": "[DE] Approach"
+      "part1": "Unser ",
+      "part2": "Ansatz"
     },
     "items": [
       {
-        "title": "[DE] Discreet",
-        "description": "[DE] We value confidentiality, trust, and lasting relationships."
+        "title": "Unabhängig",
+        "description": "Wir handeln objektiv und mit langfristiger Perspektive."
       },
       {
-        "title": "[DE] Independent",
-        "description": "[DE] We act with objectivity and a long-term perspective."
+        "title": "Diskret",
+        "description": "Vertrauen und Verlässlichkeit stehen im Mittelpunkt unserer Arbeit."
       },
       {
-        "title": "[DE] Strategic",
-        "description": "[DE] We focus on opportunities that create sustainable economic and societal value."
+        "title": "Langfristig",
+        "description": "Wir konzentrieren uns auf nachhaltige Wertschöpfung und strategische Partnerschaften."
       }
     ]
   },
   "focus": {
-    "subtitle": "[DE] focus",
+    "subtitle": "Fokus",
     "headline": {
-      "part1": "[DE] Areas ",
-      "part2": "[DE] of Focus"
+      "part1": "Fokus",
+      "part2": "bereiche"
     },
     "items": [
-      { "title": "[DE] Resilience", "number": "01" },
-      { "title": "[DE] Infrastructure and Technology", "number": "02" },
-      { "title": "[DE] Real Assets", "number": "03" },
-      { "title": "[DE] Industrial Development", "number": "04" },
-      { "title": "[DE] Future-Proof Technologies", "number": "05" },
-      { "title": "[DE] Sustainable Growth", "number": "06" },
-      { "title": "[DE] Long-Term Value Creation & Supply-Chains", "number": "07" },
-      { "title": "[DE] International Partnerships", "number": "08" }
+      { "title": "Widerstandsfähigkeit", "number": "01" },
+      { "title": "Infrastruktur und Technologie", "number": "02" },
+      { "title": "Real Assets", "number": "03" },
+      { "title": "Industrielle Entwicklung", "number": "04" },
+      { "title": "Zukunftsorientierte Lösungen", "number": "05" },
+      { "title": "Nachhaltiges Wachstum", "number": "06" },
+      { "title": "Langfristige Wertschöpfung", "number": "07" },
+      { "title": "Internationale Partnerschaften", "number": "08" }
     ]
   },
   "presence": {
-    "subtitle": "[DE] presence",
+    "subtitle": "Gegenwart",
     "headline": {
-      "part1": "[DE] Based in ",
-      "part2": "[DE] Switzerland. Connected Internationally."
+      "part1": "In der ",
+      "part2": "Schweiz verwurzelt. International vernetzt."
     },
-    "description": "[DE] From our base in Switzerland, we work with a trusted network of partners, experts, investors, and industry leaders across the world.",
-    "mapAlt": "[DE] Global presence map centered on Switzerland"
+    "description": "Von unserem Standort in Zug aus arbeiten wir mit einem ausgewählten Netzwerk von Unternehmern, Investoren, Experten und Geschäftspartnern international zusammen.",
+    "mapAlt": "Globale Präsenzkarte mit Fokus auf die Schweiz"
   },
   "footer": {
-    "addressLabel": "[DE] Address",
+    "addressLabel": "Adresse",
     "addressLines": [
-      "[DE] SIX10 Strategic Group AG",
-      "[DE] General-Guisan-Strasse 6",
-      "[DE] 6300 Zug"
+      "SIX10 Strategic Group AG",
+      "General-Guisan-Strasse 6",
+      "6300 Zug"
     ],
-    "contactLabel": "[DE] Contact",
+    "contactLabel": "Kontakt",
     "phone": "+41 41 *** *0 00",
     "email": "info@six10.ch",
     "form": {
       "headline": {
-        "part1": "[DE] Contact ",
-        "part2": "[DE] us"
+        "part1": "Kontaktieren ",
+        "part2": "Sie uns"
       },
-      "nameLabel": "[DE] Name",
-      "namePlaceholder": "[DE] Enter your full name",
-      "phoneLabel": "[DE] Phone Number",
-      "phonePlaceholder": "[DE] +1 (555) 000-0000",
-      "emailLabel": "[DE] Email Address",
-      "emailPlaceholder": "[DE] email@company.com",
-      "messageLabel": "[DE] Message",
-      "messagePlaceholder": "[DE] Tell us about your project or inquiry...",
-      "submit": "[DE] Send Message"
+      "nameLabel": "Name",
+      "namePlaceholder": "Geben Sie Ihren vollständigen Namen ein",
+      "phoneLabel": "Telefonnummer",
+      "phonePlaceholder": "+1 (555) 000-0000",
+      "emailLabel": "E-Mail-Adresse",
+      "emailPlaceholder": "email@company.com",
+      "messageLabel": "Nachricht",
+      "messagePlaceholder": "Teilen Sie uns Ihr Projekt oder Ihre Anfrage mit...",
+      "submit": "Nachricht senden"
     }
   }
 }
