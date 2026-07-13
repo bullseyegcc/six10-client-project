@@ -59,6 +59,17 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
         />
       </div>
 
+      <div className="pointer-events-none absolute bottom-0 left-0">
+        <Image
+          src="/cross-big.png"
+          alt=""
+          width={256}
+          height={241}
+          aria-hidden
+          className="h-auto w-[180px] opacity-25 sm:w-[220px] lg:w-[256px]"
+        />
+      </div>
+
       <div className="relative mx-auto grid w-full max-w-[1440px] gap-12 px-6 py-16 md:px-12 md:py-20 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-24">
         <ScrollReveal className="flex flex-col gap-10 lg:gap-12">
           <div className="relative h-10 w-[161px] shrink-0 md:h-14 md:w-[225px]">
