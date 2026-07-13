@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+import { CtaLink } from "./cta-link";
 import { HeroRevealHeadline } from "./hero-reveal-headline";
 
 type HeroAnimatedContentProps = {
@@ -59,15 +60,9 @@ export function HeroAnimatedContent({
           {description}
         </p>
 
-        <a
-          href="#contact"
-          className="inline-flex items-center gap-3 bg-white px-9 py-5 text-xs font-normal tracking-[0.2em] text-[#0a1428] transition-all duration-300 hover:translate-x-0.5 hover:opacity-90 sm:text-sm"
-        >
+        <CtaLink href="#contact" variant="light">
           {cta}
-          <span aria-hidden className="text-base leading-none">
-            →
-          </span>
-        </a>
+        </CtaLink>
       </div>
     </div>
   );

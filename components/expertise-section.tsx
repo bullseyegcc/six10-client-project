@@ -1,5 +1,6 @@
 import type { Dictionary } from "@/get-dictionary";
 
+import { CtaLink } from "./cta-link";
 import { ScrollReveal } from "./scroll-reveal";
 import { SectionSubtitle } from "./section-subtitle";
 
@@ -13,33 +14,44 @@ const EXPERTISE_IMAGES = [
 
 const GREY_BG_BLEND_IMAGES = new Set<string>(["/expertise/resilience.gif"]);
 
+const STACK_TOP_REM = 6;
+const STACK_STEP_REM = 1.5;
+
 type ExpertiseItemProps = {
   title: string;
   description: string;
   imageSrc: string;
-  isLast?: boolean;
   index: number;
+  total: number;
 };
 
 function ExpertiseItem({
   title,
   description,
   imageSrc,
-  isLast = false,
   index,
+  total,
 }: ExpertiseItemProps) {
   return (
-    <ScrollReveal delay={index * 80}>
+    <div
+      className="sticky"
+      style={{
+        top: `calc(${STACK_TOP_REM}rem + ${index * STACK_STEP_REM}rem)`,
+        zIndex: index + 1,
+      }}
+    >
       <article
-        className={`py-10 lg:py-12 ${isLast ? "" : "border-b border-[#1a2241]"}`}
+        className={`border-b border-[#1a2241] bg-white py-10 transition-shadow duration-300 lg:py-12 ${
+          index === total - 1 ? "shadow-none" : ""
+        }`}
       >
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:gap-10">
           <div className="relative pt-16 lg:pt-20">
             <span
               aria-hidden
-              className="absolute left-0 top-16 h-[21px] w-[18px] bg-[#1a2241] transition-transform duration-500 ease-out lg:top-20"
+              className="absolute left-0 top-16 h-[21px] w-[18px] bg-[#1a2241] transition-transform duration-500 ease-out lg:top-18"
             />
-            <h3 className="max-w-[265px] pl-[18px] text-[32px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:text-[38px] sm:leading-[42px]">
+            <h3 className="max-w-[265px] pl-[18px] text-[32px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:text-[38px] sm:leading-[42px] lg:pl-[30px]">
               {title}
             </h3>
           </div>
@@ -67,7 +79,7 @@ function ExpertiseItem({
           </div>
         </div>
       </article>
-    </ScrollReveal>
+    </div>
   );
 }
 
@@ -99,15 +111,9 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
             </div>
 
             <ScrollReveal delay={180}>
-              <a
-                href="#contact"
-                className="inline-flex h-14 w-[200px] items-center justify-center gap-3 bg-[#1a2241] text-[15.75px] font-medium uppercase tracking-[0.025em] text-white transition-all duration-300 hover:translate-x-0.5 hover:opacity-90"
-              >
+              <CtaLink href="#contact" variant="dark">
                 {expertise.cta}
-                <span aria-hidden className="text-base leading-none">
-                  →
-                </span>
-              </a>
+              </CtaLink>
             </ScrollReveal>
           </div>
 
@@ -118,10 +124,11 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
                 title={item.title}
                 description={item.description}
                 imageSrc={EXPERTISE_IMAGES[index]}
-                isLast={index === expertise.items.length - 1}
                 index={index}
+                total={expertise.items.length}
               />
             ))}
+            <div aria-hidden className="h-[30vh] min-h-[12rem] lg:h-[40vh]" />
           </div>
         </div>
       </div>
