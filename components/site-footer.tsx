@@ -120,60 +120,66 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
 
         <ScrollReveal direction="right" delay={100}>
           <div className="relative bg-white px-6 py-8 sm:px-8 sm:py-10">
-          <div className="pointer-events-none absolute right-6 top-6 opacity-20 sm:right-8 sm:top-8">
-            <Image
-              src="/subtitle-logo.png"
-              alt=""
-              width={23}
-              height={23}
-              aria-hidden
-            />
-          </div>
-
-          <div className="border-b border-dashed border-[#bcbcbc] pb-5">
-            <h2 className="text-4xl font-medium leading-tight tracking-[-0.028em] sm:text-[48px] sm:leading-[74px]">
-              <span className="text-[#1a2241]">
-                {footer.form.headline.part1}
-              </span>
-              <span className="text-[#bbb]">{footer.form.headline.part2}</span>
-            </h2>
-          </div>
-
-          <form className="mt-10 flex flex-col gap-10" action="#" method="post">
-            <ContactField
-              label={footer.form.nameLabel}
-              placeholder={footer.form.namePlaceholder}
-            />
-
-            <div className="grid gap-10 sm:grid-cols-2 sm:gap-8">
-              <ContactField
-                label={footer.form.phoneLabel}
-                placeholder={footer.form.phonePlaceholder}
-                type="tel"
-              />
-              <ContactField
-                label={footer.form.emailLabel}
-                placeholder={footer.form.emailPlaceholder}
-                type="email"
+            <div className="pointer-events-none absolute right-6 top-6 sm:-right-3 sm:-top-4">
+              <Image
+                src="/cross-icon.png"
+                alt=""
+                width={80}
+                height={80}
+                aria-hidden
               />
             </div>
 
-            <ContactField
-              label={footer.form.messageLabel}
-              placeholder={footer.form.messagePlaceholder}
-              type="textarea"
-            />
+            <div className="border-b border-dashed border-[#bcbcbc] pb-5">
+              <h2 className="text-4xl font-medium leading-tight tracking-[-0.028em] sm:text-[48px] sm:leading-[74px]">
+                <span className="text-[#1a2241]">
+                  {footer.form.headline.part1}
+                </span>
+                <span className="text-[#bbb]">
+                  {footer.form.headline.part2}
+                </span>
+              </h2>
+            </div>
 
-            <button
-              type="submit"
-              className="inline-flex h-14 w-[230px] items-center justify-center gap-3 bg-[#1a2241] text-[15.75px] font-medium uppercase tracking-[0.025em] text-white transition-opacity hover:opacity-90"
+            <form
+              className="mt-10 flex flex-col gap-10"
+              action="#"
+              method="post"
             >
-              {footer.form.submit}
-              <span aria-hidden className="text-base leading-none">
-                →
-              </span>
-            </button>
-          </form>
+              <ContactField
+                label={footer.form.nameLabel}
+                placeholder={footer.form.namePlaceholder}
+              />
+
+              <div className="grid gap-10 sm:grid-cols-2 sm:gap-8">
+                <ContactField
+                  label={footer.form.phoneLabel}
+                  placeholder={footer.form.phonePlaceholder}
+                  type="tel"
+                />
+                <ContactField
+                  label={footer.form.emailLabel}
+                  placeholder={footer.form.emailPlaceholder}
+                  type="email"
+                />
+              </div>
+
+              <ContactField
+                label={footer.form.messageLabel}
+                placeholder={footer.form.messagePlaceholder}
+                type="textarea"
+              />
+
+              <button
+                type="submit"
+                className="inline-flex h-14 w-[230px] items-center justify-center gap-3 bg-[#1a2241] text-[15.75px] font-medium uppercase tracking-[0.025em] text-white transition-opacity hover:opacity-90"
+              >
+                {footer.form.submit}
+                <span aria-hidden className="text-base leading-none">
+                  →
+                </span>
+              </button>
+            </form>
           </div>
         </ScrollReveal>
       </div>
