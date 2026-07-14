@@ -1,13 +1,15 @@
 import type { Dictionary } from "@/get-dictionary";
+import type { Locale } from "@/i18n-config";
 
 import { HeroAnimatedContent } from "./hero-animated-content";
 import { SiteHeader } from "./site-header";
 
 type HeroSectionProps = {
   dictionary: Dictionary;
+  locale: Locale;
 };
 
-export function HeroSection({ dictionary }: HeroSectionProps) {
+export function HeroSection({ dictionary, locale }: HeroSectionProps) {
   const { common, hero } = dictionary;
 
   return (
@@ -27,7 +29,12 @@ export function HeroSection({ dictionary }: HeroSectionProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a1428]/60 via-transparent to-[#0a1428]/30" />
       </div>
 
-      <SiteHeader logoAlt={common.logoAlt} menuLabel={common.menuLabel} />
+      <SiteHeader
+        logoAlt={common.logoAlt}
+        locale={locale}
+        languageLabel={common.languageLabel}
+        menuLabel={common.menuLabel}
+      />
 
       <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1440px] flex-col justify-end px-6 pb-16 pt-32 md:px-12 lg:px-16 lg:pb-24">
         <HeroAnimatedContent

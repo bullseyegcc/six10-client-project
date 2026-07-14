@@ -1,6 +1,7 @@
 {
   "common": {
     "logoAlt": "SIX10 Logo",
+    "languageLabel": "Sprache ändern",
     "menuLabel": "Menü"
   },
   "hero": {
