@@ -39,14 +39,14 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
         direction="right"
         delay={120}
         duration={900}
-        className="relative mt-12 flex min-h-[500px] items-center justify-end lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:min-h-0 lg:w-[60vw] lg:max-w-[1100px]"
+        className="relative mt-12 flex min-h-[420px] items-center justify-end -right-24 lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:min-h-0 lg:w-[60vw] lg:max-w-[1100px]"
       >
         <Image
           src="/presence/CTA-Globe.png"
           alt={presence.mapAlt}
           width={1189}
           height={902}
-          className="gentle-float h-auto w-full max-w-[860px] object-contain object-right lg:max-w-none lg:w-full lg:translate-x-[0%]"
+          className="h-auto w-full max-w-[860px] origin-right scale-150 object-contain object-right lg:max-w-none lg:w-full lg:translate-x-[0%] lg:scale-100"
           sizes="(max-width: 1024px) 100vw, 60vw"
         />
       </ScrollReveal>
