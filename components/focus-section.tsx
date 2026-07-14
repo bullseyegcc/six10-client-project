@@ -48,7 +48,7 @@ function FocusItem({
           isLast ? "" : "group-hover:brightness-0 group-hover:invert"
         }`}
       />
-      <p className="flex-1 text-xl font-light leading-tight tracking-[-0.01em] text-black transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:text-white sm:text-[28px] sm:leading-[42px]">
+      <p className="flex-1 text-xl font-light leading-tight tracking-[-0.01em] text-[#1A2241] transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:text-white sm:text-[28px] sm:leading-[42px]">
         {title}
       </p>
       <span className="shrink-0 text-base text-black/20 transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:text-white/50">

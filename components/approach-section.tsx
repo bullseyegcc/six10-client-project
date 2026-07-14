@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { useState } from "react";
 
 import type { Dictionary } from "@/get-dictionary";
 
@@ -9,22 +12,28 @@ type ApproachCardProps = {
   title: string;
   description: string;
   index: number;
-  isActive?: boolean;
+  isActive: boolean;
+  onHoverStart: () => void;
+  onHoverEnd: () => void;
 };
 
 function ApproachCard({
   title,
   description,
   index,
-  isActive = false,
+  isActive,
+  onHoverStart,
+  onHoverEnd,
 }: ApproachCardProps) {
   return (
     <ScrollReveal delay={index * 100} direction="up">
       <article
-        className={`group relative flex flex-col overflow-hidden px-7 pb-10 pt-8 transition-[height,background-color,color] duration-500 ease-out sm:px-8 sm:pt-10 ${
+        onMouseEnter={onHoverStart}
+        onMouseLeave={onHoverEnd}
+        className={`relative flex flex-col overflow-hidden px-7 pb-10 pt-8 transition-[height,background-color,color] duration-500 ease-out sm:px-8 sm:pt-10 ${
           isActive
             ? "z-10 h-[552px] bg-[#1a2241] text-white"
-            : "h-[316px] bg-white text-black hover:z-10 hover:bg-[#1a2241] hover:text-white md:hover:h-[552px]"
+            : "h-[316px] bg-white text-black"
         }`}
       >
         <Image
@@ -34,21 +43,17 @@ function ApproachCard({
           height={23}
           aria-hidden
           className={`h-[23px] w-[23px] shrink-0 transition-opacity duration-300 ${
-            isActive ? "opacity-0" : "opacity-70 group-hover:opacity-0"
+            isActive ? "opacity-0" : "opacity-70"
           }`}
         />
 
         <div className="relative z-10 mt-16 sm:mt-20">
-          <h3
-            className={`text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 sm:text-[44px] ${
-              isActive ? "text-white" : "group-hover:text-white"
-            }`}
-          >
+          <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 sm:text-[44px]">
             {title}
           </h3>
           <p
             className={`mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] transition-colors duration-300 sm:min-h-24 sm:text-2xl sm:leading-8 ${
-              isActive ? "text-white" : "text-[#757575] group-hover:text-white"
+              isActive ? "text-white" : "text-[#757575]"
             }`}
           >
             {description}
@@ -59,7 +64,7 @@ function ApproachCard({
           className={`pointer-events-none absolute inset-x-0 bottom-0 transition-all duration-500 ${
             isActive
               ? "h-[140px] opacity-100 sm:h-[180px]"
-              : "h-0 opacity-0 group-hover:h-[140px] group-hover:opacity-100 sm:group-hover:h-[180px]"
+              : "h-0 opacity-0"
           }`}
         >
           <Image
@@ -82,6 +87,10 @@ type ApproachSectionProps = {
 
 export function ApproachSection({ dictionary }: ApproachSectionProps) {
   const { approach } = dictionary;
+  const defaultIndex = Math.floor((approach.items.length - 1) / 2);
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+
+  const activeIndex = hoveredIndex ?? defaultIndex;
 
   return (
     <section className="bg-[#F8F9FA]">
@@ -102,7 +111,9 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
               title={item.title}
               description={item.description}
               index={index}
-              isActive={index === Math.floor((approach.items.length - 1) / 2)}
+              isActive={index === activeIndex}
+              onHoverStart={() => setHoveredIndex(index)}
+              onHoverEnd={() => setHoveredIndex(null)}
             />
           ))}
         </div>

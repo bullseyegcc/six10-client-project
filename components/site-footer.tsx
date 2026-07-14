@@ -66,7 +66,7 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
           width={256}
           height={241}
           aria-hidden
-          className="h-auto w-[180px] opacity-25 sm:w-[220px] lg:w-[256px]"
+          className="h-auto w-[180px] sm:w-[220px] lg:w-[256px]"
         />
       </div>
 
