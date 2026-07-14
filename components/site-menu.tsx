@@ -99,7 +99,6 @@ export function SiteMenu({
             </button>
           </div>
 
-          {/*           <nav className="mt-14 md:mt-20"> */}
           <nav className="mt-14 md:mt-20">
             <ul className="flex flex-col gap-3 md:gap-6">
               {items.map((item, index) => (
@@ -117,41 +116,40 @@ export function SiteMenu({
               ))}
             </ul>
           </nav>
-          {/* <div className="relative z-10 mt-12 flex flex-col gap-6 md:mt-16 md:flex-row md:items-end md:justify-between md:gap-8"> */}
-          <div className="relative z-10 mt-auto flex flex-col gap-6 pt-10 md:flex-row md:items-end md:justify-between md:gap-8 md:pt-16 md:mt-24">
-            <div className="flex flex-col gap-3 md:gap-6">
-              <p className="text-[9px] font-medium uppercase tracking-[0.06em] text-white/60 md:text-xl md:leading-3 md:tracking-[0.06em]">
+          <div className="relative z-10 mt-24 flex flex-col gap-3 pt-8 md:mt-24 md:flex-row md:items-end md:justify-between md:gap-8 md:pt-16">
+            <div className="flex flex-col gap-2 md:gap-6">
+              <p className="text-xs font-medium uppercase tracking-[0.06em] text-white/60 md:text-xl md:leading-3">
                 {contactLabel}
               </p>
-              <div className="flex items-center gap-2 md:gap-2">
+              <div className="flex items-center gap-2">
                 <span
                   aria-hidden
-                  className="h-1.5 w-1.5 shrink-0 bg-white md:h-3 md:w-3"
+                  className="h-2 w-2 shrink-0 bg-white md:h-3 md:w-3"
                 />
                 <a
                   href={`tel:${phone.replace(/\s/g, "")}`}
-                  className="text-[11px] font-medium tracking-[-0.01em] text-white/80 transition-opacity hover:opacity-100 md:text-2xl md:leading-[22px]"
+                  className="text-sm font-medium tracking-[-0.01em] text-white/80 transition-opacity hover:opacity-100 md:text-2xl md:leading-[22px]"
                 >
                   {phone}
                 </a>
               </div>
             </div>
 
-            <div className="flex items-center gap-2 md:gap-2">
+            <div className="flex items-center gap-2">
               <span
                 aria-hidden
-                className="h-1.5 w-1.5 shrink-0 bg-white md:h-3 md:w-3"
+                className="h-2 w-2 shrink-0 bg-white md:h-3 md:w-3"
               />
               <a
                 href={`mailto:${email}`}
-                className="text-[11px] font-medium tracking-[-0.01em] text-white/80 transition-opacity hover:opacity-100 md:text-2xl md:leading-[22px]"
+                className="text-sm font-medium tracking-[-0.01em] text-white/80 transition-opacity hover:opacity-100 md:text-2xl md:leading-[22px]"
               >
                 {email}
               </a>
             </div>
           </div>
 
-          <div className="pointer-events-none absolute -bottom-8 -left-8 md:-bottom-16 md:-left-16">
+          <div className="pointer-events-none absolute bottom-0 -left-2 md:-bottom-16 md:-left-16">
             <Image
               src="/cross-big.png"
               alt=""
