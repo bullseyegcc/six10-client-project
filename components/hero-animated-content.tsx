@@ -26,7 +26,7 @@ export function HeroAnimatedContent({
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     if (prefersReducedMotion) {
@@ -36,13 +36,13 @@ export function HeroAnimatedContent({
 
     const timer = window.setTimeout(
       () => setAsideVisible(true),
-      ASIDE_DELAY_MS
+      ASIDE_DELAY_MS,
     );
     return () => window.clearTimeout(timer);
   }, []);
 
   return (
-    <div className="grid items-end gap-12 lg:grid-cols-2 lg:gap-12">
+    <div className="grid items-end gap-8 lg:grid-cols-2 lg:gap-12">
       <HeroRevealHeadline
         parts={[
           { text: headline.part1, className: "text-white" },
@@ -52,15 +52,19 @@ export function HeroAnimatedContent({
       />
 
       <div
-        className={`flex max-w-sm flex-col items-start gap-8 transition-all duration-700 ease-out lg:ml-auto lg:pb-10 ${
+        className={`flex w-full flex-col items-center gap-8 transition-all duration-700 ease-out lg:ml-auto lg:max-w-sm lg:items-start lg:pb-10 ${
           asideVisible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
         }`}
       >
-        <p className="text-sm leading-relaxed text-white sm:text-xl">
+        <p className="w-full max-w-sm text-lg leading-relaxed text-white sm:text-xl lg:max-w-none">
           {description}
         </p>
 
-        <CtaLink href="#contact" variant="light">
+        <CtaLink
+          href="#contact"
+          variant="light"
+          className="w-full max-w-sm justify-center lg:w-auto lg:max-w-none lg:justify-start"
+        >
           {cta}
         </CtaLink>
       </div>

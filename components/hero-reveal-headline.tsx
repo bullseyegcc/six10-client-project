@@ -27,14 +27,14 @@ export function HeroRevealHeadline({
           word,
           className: part.className,
           key: `${partIndex}-${wordIndex}`,
-        }))
+        })),
       ),
-    [parts]
+    [parts],
   );
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     if (prefersReducedMotion) {
@@ -54,7 +54,7 @@ export function HeroRevealHeadline({
   }, [onComplete, words.length]);
 
   return (
-    <h1 className="max-w-2xl text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl lg:text-[5.5rem]">
+    <h1 className="max-w-2xl text-5xl font-bold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl lg:text-[5.5rem]">
       {words.map((item, index) => (
         <Fragment key={item.key}>
           {index > 0 ? " " : null}
