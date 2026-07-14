@@ -91,7 +91,7 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
   const { expertise } = dictionary;
 
   return (
-    <section className="bg-white">
+    <section id="expertise" className="bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12 lg:px-16">
         <div className="lg:grid lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
           <div className="flex flex-col justify-between gap-12 py-16 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:self-start lg:py-32">

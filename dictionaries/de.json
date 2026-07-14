@@ -2,7 +2,16 @@
   "common": {
     "logoAlt": "SIX10 Logo",
     "languageLabel": "Sprache ändern",
-    "menuLabel": "Menü"
+    "menuLabel": "Menü",
+    "menuTitle": "Gesamtes Menü",
+    "menuCloseLabel": "Menü schließen",
+    "menuItems": [
+      { "label": "Startseite", "href": "#top" },
+      { "label": "Über uns", "href": "#about" },
+      { "label": "Expertise", "href": "#expertise" },
+      { "label": "Fokus", "href": "#focus" },
+      { "label": "Kontakt", "href": "#contact" }
+    ]
   },
   "hero": {
     "headline": {

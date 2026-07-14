@@ -10,10 +10,13 @@ type HeroSectionProps = {
 };
 
 export function HeroSection({ dictionary, locale }: HeroSectionProps) {
-  const { common, hero } = dictionary;
+  const { common, hero, footer } = dictionary;
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-black">
+    <section
+      id="top"
+      className="relative min-h-screen overflow-hidden bg-black"
+    >
       <div className="pointer-events-none absolute inset-0">
         <video
           autoPlay
@@ -34,6 +37,12 @@ export function HeroSection({ dictionary, locale }: HeroSectionProps) {
         locale={locale}
         languageLabel={common.languageLabel}
         menuLabel={common.menuLabel}
+        menuTitle={common.menuTitle}
+        menuCloseLabel={common.menuCloseLabel}
+        menuItems={common.menuItems}
+        contactLabel={footer.contactLabel}
+        phone={footer.phone}
+        email={footer.email}
       />
 
       <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1440px] flex-col justify-end px-6 pb-16 pt-32 md:px-12 lg:px-16 lg:pb-24">

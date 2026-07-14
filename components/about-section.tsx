@@ -11,7 +11,7 @@ export function AboutSection({ dictionary }: AboutSectionProps) {
   const { about } = dictionary;
 
   return (
-    <section className="bg-[#F8F9FA]">
+    <section id="about" className="bg-[#F8F9FA]">
       <div className="mx-auto w-full max-w-[1440px] px-6 py-20 md:px-12 md:py-28 lg:px-16 lg:py-32">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-24">
           <ScrollReveal>

@@ -66,7 +66,7 @@ export function FocusSection({ dictionary }: FocusSectionProps) {
   const { focus } = dictionary;
 
   return (
-    <section className="bg-white">
+    <section id="focus" className="bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 py-20 md:px-12 md:py-28 lg:px-16 lg:py-32">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
           <ScrollReveal>
