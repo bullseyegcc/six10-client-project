@@ -41,19 +41,21 @@ function ExpertiseItem({
       }}
     >
       <article
-        className={`border-b border-[#1a2241] bg-white py-10 transition-shadow duration-300 lg:py-12 ${
+        className={`border-b border-[#1a2241] bg-white pb-10 sm:py-10 transition-shadow duration-300 lg:py-12 ${
           index === total - 1 ? "shadow-none" : ""
         }`}
       >
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:gap-10">
           <div className="relative pt-16 lg:pt-20">
-            <span
-              aria-hidden
-              className="absolute left-0 top-16 h-[21px] w-[18px] bg-[#1a2241] transition-transform duration-500 ease-out lg:top-18"
-            />
-            <h3 className="max-w-[265px] pl-[18px] text-[32px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:text-[38px] sm:leading-[42px] lg:pl-[30px]">
-              {title}
-            </h3>
+            <div className="flex items-start gap-3 sm:block">
+              <span
+                aria-hidden
+                className="mt-[calc((1lh-24px)/2)] h-6 w-[5px] shrink-0 bg-[#1a2241] text-[26px] leading-[1.1] transition-transform duration-500 ease-out sm:absolute sm:left-0 sm:top-16 sm:mt-0 sm:h-[21px] sm:w-[18px] lg:top-18"
+              />
+              <h3 className="max-w-full flex-1 text-[26px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:max-w-[265px] sm:pl-[18px] sm:text-[38px] sm:leading-[42px] lg:pl-[30px]">
+                {title}
+              </h3>
+            </div>
           </div>
 
           <div className="flex flex-col items-end">
@@ -94,7 +96,7 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
     <section id="expertise" className="bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12 lg:px-16">
         <div className="lg:grid lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
-          <div className="flex flex-col justify-between gap-12 py-16 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:self-start lg:py-32">
+          <div className="flex flex-col justify-between gap-12 py-0 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:self-start lg:py-32">
             <div className="flex flex-col gap-10 lg:gap-12">
               <ScrollReveal>
                 <SectionSubtitle label={expertise.subtitle} variant="large" />
@@ -110,7 +112,7 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
               </ScrollReveal>
             </div>
 
-            <ScrollReveal delay={180}>
+            <ScrollReveal delay={180} className="hidden lg:block">
               <CtaLink href="#contact" variant="dark">
                 {expertise.cta}
               </CtaLink>
@@ -128,8 +130,18 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
                 total={expertise.items.length}
               />
             ))}
+
             <div aria-hidden className="h-[30vh] min-h-[12rem] lg:h-[40vh]" />
           </div>
+          <ScrollReveal delay={80} className="flex justify-center lg:hidden">
+            <CtaLink
+              href="#contact"
+              variant="dark"
+              className="w-full max-w-sm justify-center"
+            >
+              {expertise.cta}
+            </CtaLink>
+          </ScrollReveal>
         </div>
       </div>
     </section>

@@ -78,7 +78,7 @@ export function FocusSection({ dictionary }: FocusSectionProps) {
             </h2>
           </ScrollReveal>
 
-          <div className="border-l-2 border-[#e2e2e2]">
+          <div className="sm:border-l-2 sm:border-[#e2e2e2]">
             <ul>
               {focus.items.map((item, index) => (
                 <FocusItem
