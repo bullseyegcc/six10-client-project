@@ -99,14 +99,15 @@ export function SiteMenu({
             </button>
           </div>
 
-          <nav className="mt-14 flex flex-1 flex-col md:mt-[119px]">
-            <ul className="flex flex-col gap-[15px] md:gap-8">
+          {/*           <nav className="mt-14 md:mt-20"> */}
+          <nav className="mt-14 md:mt-20">
+            <ul className="flex flex-col gap-3 md:gap-6">
               {items.map((item, index) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     onClick={onClose}
-                    className={`block text-2xl font-medium leading-9 tracking-[-0.03em] text-white transition-opacity duration-300 hover:opacity-100 md:text-[56px] md:leading-[80px] md:tracking-[-1.7px] ${
+                    className={`block text-2xl font-medium leading-9 tracking-[-0.03em] text-white transition-opacity duration-300 hover:opacity-100 md:text-5xl md:leading-[60px] md:tracking-[-1.7px] ${
                       index === 0 ? "opacity-100" : "opacity-60"
                     }`}
                   >
@@ -116,8 +117,8 @@ export function SiteMenu({
               ))}
             </ul>
           </nav>
-
-          <div className="relative z-10 mt-auto flex flex-col gap-6 pt-10 md:flex-row md:items-end md:justify-between md:gap-8 md:pt-16">
+          {/* <div className="relative z-10 mt-12 flex flex-col gap-6 md:mt-16 md:flex-row md:items-end md:justify-between md:gap-8"> */}
+          <div className="relative z-10 mt-auto flex flex-col gap-6 pt-10 md:flex-row md:items-end md:justify-between md:gap-8 md:pt-16 md:mt-24">
             <div className="flex flex-col gap-3 md:gap-6">
               <p className="text-[9px] font-medium uppercase tracking-[0.06em] text-white/60 md:text-xl md:leading-3 md:tracking-[0.06em]">
                 {contactLabel}
