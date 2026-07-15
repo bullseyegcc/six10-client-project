@@ -6,6 +6,8 @@
 
 The **three-dot (ellipsis) button** is not responding when clicked. No menu or action is displayed, making the button non-functional.
 
+**Developer note:** Resolved
+
 **![][image1]**
 
 **Bug ID: 002**
@@ -112,6 +114,8 @@ A **hamburger menu** should be implemented and should contain the following navi
 
 The **Area of Focus** section does not match the approved Figma design. The **heading style** and the **content layout on the right side** differ from the design specifications, resulting in an inconsistent user interface.
 
+**Developer note:** Resolved
+
 ![][image12] ![][image13]
 
 **Bug ID: 012**
@@ -119,6 +123,8 @@ The **Area of Focus** section does not match the approved Figma design. The **he
 **Bug Description:**
 
 The **Presence** section does not match the approved Figma design. The **heading style** and the **image displayed on the right side** differ from the design specifications, resulting in an inconsistent user interface.
+
+**Developer note:** Resolved
 
 ![][image14] ![][image15]
 
