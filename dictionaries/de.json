@@ -121,12 +121,20 @@
       "nameLabel": "Name",
       "namePlaceholder": "Geben Sie Ihren vollständigen Namen ein",
       "phoneLabel": "Telefonnummer",
-      "phonePlaceholder": "+1 (555) 000-0000",
+      "phonePlaceholder": "41798400001",
       "emailLabel": "E-Mail-Adresse",
       "emailPlaceholder": "email@company.com",
       "messageLabel": "Nachricht",
       "messagePlaceholder": "Teilen Sie uns Ihr Projekt oder Ihre Anfrage mit...",
-      "submit": "Nachricht senden"
+      "submit": "Nachricht senden",
+      "success": "Vielen Dank. Ihre Nachricht wurde gesendet.",
+      "errors": {
+        "required": "Bitte füllen Sie alle Pflichtfelder aus.",
+        "nameMax": "Der Name darf höchstens 100 Zeichen lang sein.",
+        "phoneNumeric": "Die Telefonnummer darf nur Ziffern enthalten.",
+        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "submitFailed": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      }
     }
   }
 }

@@ -111,7 +111,7 @@
       "6300 Zug"
     ],
     "contactLabel": "Contact",
-    "phone": "+41 41 *** *0 00",
+    "phone": "+41 79 840 00 01",
     "email": "info@six10.ch",
     "form": {
       "headline": {
@@ -121,12 +121,20 @@
       "nameLabel": "Name",
       "namePlaceholder": "Enter your full name",
       "phoneLabel": "Phone Number",
-      "phonePlaceholder": "+1 (555) 000-0000",
+      "phonePlaceholder": "41798400001",
       "emailLabel": "Email Address",
       "emailPlaceholder": "email@company.com",
       "messageLabel": "Message",
       "messagePlaceholder": "Tell us about your project or inquiry...",
-      "submit": "Send Message"
+      "submit": "Send Message",
+      "success": "Thank you. Your message has been sent.",
+      "errors": {
+        "required": "Please fill in all required fields.",
+        "nameMax": "Name must be at most 100 characters.",
+        "phoneNumeric": "Phone number must contain digits only.",
+        "emailInvalid": "Please enter a valid email address.",
+        "submitFailed": "Something went wrong. Please try again."
+      }
     }
   }
 }

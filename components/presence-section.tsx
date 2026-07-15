@@ -21,7 +21,7 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
           </ScrollReveal>
 
           <ScrollReveal delay={100}>
-            <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] text-[#ababab] sm:text-5xl sm:leading-[1.2] lg:text-[60px] lg:leading-[74px]">
+            <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] text-[#ababab] sm:text-5xl sm:leading-[1.2] lg:text-5xl lg:leading-[74px]">
               {presence.headline.part1}
               <span className="text-[#1a2241]">{presence.headline.part2}</span>
             </h2>

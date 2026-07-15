@@ -72,7 +72,7 @@ export function FocusSection({ dictionary }: FocusSectionProps) {
           <ScrollReveal>
             <SectionSubtitle label={focus.subtitle} variant="large" />
 
-            <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] sm:text-6xl sm:leading-[74px]">
+            <h2 className="mt-10 text-5xl font-medium leading-[1.15] tracking-[-0.028em] sm:text-5xl sm:leading-[74px]">
               <span className="text-[#ababab]">{focus.headline.part1}</span>
               <span className="text-black">{focus.headline.part2}</span>
             </h2>

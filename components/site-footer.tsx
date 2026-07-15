@@ -2,47 +2,12 @@ import Image from "next/image";
 
 import type { Dictionary } from "@/get-dictionary";
 
+import { ContactForm } from "./contact-form";
 import { ScrollReveal } from "./scroll-reveal";
 
 type SiteFooterProps = {
   dictionary: Dictionary;
 };
-
-function ContactField({
-  label,
-  placeholder,
-  type = "text",
-  className = "",
-}: {
-  label: string;
-  placeholder: string;
-  type?: "text" | "email" | "tel" | "textarea";
-  className?: string;
-}) {
-  const inputClassName =
-    "w-full border-b border-[#1a2241]/10 bg-transparent py-3 text-sm text-[#1a2241] outline-none placeholder:text-[#666]/70";
-
-  return (
-    <label className={`flex flex-col gap-3 ${className}`}>
-      <span className="text-base font-medium uppercase tracking-[0.125em] text-[#1a2241]">
-        {label}
-      </span>
-      {type === "textarea" ? (
-        <textarea
-          rows={3}
-          placeholder={placeholder}
-          className={`${inputClassName} min-h-[82px] resize-none`}
-        />
-      ) : (
-        <input
-          type={type}
-          placeholder={placeholder}
-          className={inputClassName}
-        />
-      )}
-    </label>
-  );
-}
 
 export function SiteFooter({ dictionary }: SiteFooterProps) {
   const { footer, common } = dictionary;
@@ -146,51 +111,11 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
                 <span className="text-[#1a2241]">
                   {footer.form.headline.part1}
                 </span>
-                <span className="text-[#bbb]">
-                  {footer.form.headline.part2}
-                </span>
+                <span className="text-[#bbb]">{footer.form.headline.part2}</span>
               </h2>
             </div>
 
-            <form
-              className="mt-10 flex flex-col gap-10"
-              action="#"
-              method="post"
-            >
-              <ContactField
-                label={footer.form.nameLabel}
-                placeholder={footer.form.namePlaceholder}
-              />
-
-              <div className="grid gap-10 sm:grid-cols-2 sm:gap-8">
-                <ContactField
-                  label={footer.form.phoneLabel}
-                  placeholder={footer.form.phonePlaceholder}
-                  type="tel"
-                />
-                <ContactField
-                  label={footer.form.emailLabel}
-                  placeholder={footer.form.emailPlaceholder}
-                  type="email"
-                />
-              </div>
-
-              <ContactField
-                label={footer.form.messageLabel}
-                placeholder={footer.form.messagePlaceholder}
-                type="textarea"
-              />
-
-              <button
-                type="submit"
-                className="inline-flex h-14 w-[230px] items-center justify-center gap-3 bg-[#1a2241] text-[15.75px] font-medium uppercase tracking-[0.025em] text-white transition-opacity hover:opacity-90"
-              >
-                {footer.form.submit}
-                <span aria-hidden className="text-base leading-none">
-                  →
-                </span>
-              </button>
-            </form>
+            <ContactForm form={footer.form} />
           </div>
         </ScrollReveal>
       </div>
