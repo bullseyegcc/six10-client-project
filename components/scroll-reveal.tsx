@@ -15,6 +15,8 @@ type ScrollRevealProps = {
   direction?: "up" | "down" | "left" | "right";
   duration?: number;
   as?: ElementType;
+  /** Skip entrance animation below this breakpoint. */
+  disableBelow?: "md" | "lg";
 };
 
 const hiddenTransforms: Record<
@@ -27,6 +29,11 @@ const hiddenTransforms: Record<
   right: "-translate-x-7",
 };
 
+const disableBelowQuery = {
+  md: "(max-width: 767px)",
+  lg: "(max-width: 1023px)",
+} as const;
+
 export function ScrollReveal({
   children,
   className = "",
@@ -34,9 +41,11 @@ export function ScrollReveal({
   direction = "up",
   duration = 700,
   as: Component = "div",
+  disableBelow,
 }: ScrollRevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const [animationEnabled, setAnimationEnabled] = useState(!disableBelow);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
@@ -44,9 +53,21 @@ export function ScrollReveal({
     ).matches;
 
     if (prefersReducedMotion) {
+      setAnimationEnabled(false);
       setVisible(true);
       return;
     }
+
+    if (
+      disableBelow &&
+      window.matchMedia(disableBelowQuery[disableBelow]).matches
+    ) {
+      setAnimationEnabled(false);
+      setVisible(true);
+      return;
+    }
+
+    setAnimationEnabled(true);
 
     const element = ref.current;
     if (!element) return;
@@ -63,22 +84,34 @@ export function ScrollReveal({
 
     observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [disableBelow]);
 
   const hiddenTransform = hiddenTransforms[direction];
+  const mobileInstantClass =
+    disableBelow === "lg"
+      ? "max-lg:!translate-x-0 max-lg:!translate-y-0 max-lg:!opacity-100 max-lg:!transition-none"
+      : disableBelow === "md"
+        ? "max-md:!translate-x-0 max-md:!translate-y-0 max-md:!opacity-100 max-md:!transition-none"
+        : "";
 
   return (
     <Component
       ref={ref}
-      className={`${className} transition-all ease-out ${
+      className={`${className} ${mobileInstantClass} ${
+        animationEnabled ? "transition-all ease-out" : ""
+      } ${
         visible
           ? "translate-x-0 translate-y-0 opacity-100"
           : `opacity-0 ${hiddenTransform}`
       }`}
-      style={{
-        transitionDuration: `${duration}ms`,
-        transitionDelay: visible ? `${delay}ms` : "0ms",
-      }}
+      style={
+        animationEnabled
+          ? {
+              transitionDuration: `${duration}ms`,
+              transitionDelay: visible ? `${delay}ms` : "0ms",
+            }
+          : undefined
+      }
     >
       {children}
     </Component>

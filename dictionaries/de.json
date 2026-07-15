@@ -64,12 +64,12 @@
     },
     "items": [
       {
-        "title": "Unabhängig",
-        "description": "Wir handeln objektiv und mit langfristiger Perspektive."
-      },
-      {
         "title": "Diskret",
         "description": "Vertrauen und Verlässlichkeit stehen im Mittelpunkt unserer Arbeit."
+      },
+      {
+        "title": "Unabhängig",
+        "description": "Wir handeln objektiv und mit langfristiger Perspektive."
       },
       {
         "title": "Langfristig",

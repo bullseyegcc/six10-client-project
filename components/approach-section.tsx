@@ -12,6 +12,7 @@ type ApproachCardProps = {
   title: string;
   description: string;
   index: number;
+  featuredIndex: number;
   isActive: boolean;
   onHoverStart: () => void;
   onHoverEnd: () => void;
@@ -21,12 +22,24 @@ function ApproachCard({
   title,
   description,
   index,
+  featuredIndex,
   isActive,
   onHoverStart,
   onHoverEnd,
 }: ApproachCardProps) {
+  const mobileOrderClass =
+    index === featuredIndex
+      ? "order-1 md:order-none"
+      : index < featuredIndex
+        ? "order-2 md:order-none"
+        : "order-3 md:order-none";
+
   return (
-    <ScrollReveal delay={index * 100} direction="up">
+    <ScrollReveal
+      delay={index * 100}
+      direction="up"
+      className={mobileOrderClass}
+    >
       <article
         onMouseEnter={onHoverStart}
         onMouseLeave={onHoverEnd}
@@ -111,6 +124,7 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
               title={item.title}
               description={item.description}
               index={index}
+              featuredIndex={defaultIndex}
               isActive={index === activeIndex}
               onHoverStart={() => setHoveredIndex(index)}
               onHoverEnd={() => setHoveredIndex(null)}

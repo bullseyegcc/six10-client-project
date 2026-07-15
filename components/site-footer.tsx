@@ -96,13 +96,14 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
 
         <ScrollReveal direction="right" delay={100}>
           <div className="relative bg-white px-6 py-8 sm:px-8 sm:py-10">
-            <div className="pointer-events-none absolute right-6 top-6 sm:-right-3 sm:-top-4">
+            <div className="pointer-events-none absolute -right-3 -top-3 sm:-right-3 sm:-top-4">
               <Image
                 src="/cross-icon.png"
                 alt=""
                 width={80}
                 height={80}
                 aria-hidden
+                className="h-16 w-16 sm:h-20 sm:w-20"
               />
             </div>
 
@@ -111,7 +112,9 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
                 <span className="text-[#1a2241]">
                   {footer.form.headline.part1}
                 </span>
-                <span className="text-[#bbb]">{footer.form.headline.part2}</span>
+                <span className="text-[#bbb]">
+                  {footer.form.headline.part2}
+                </span>
               </h2>
             </div>
 

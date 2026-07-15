@@ -39,7 +39,7 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
         direction="right"
         delay={120}
         duration={900}
-        className="relative mt-12 flex min-h-[420px] items-center justify-end -right-24 lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:min-h-0 lg:w-[60vw] lg:max-w-[1100px]"
+        className="relative mt-0 flex min-h-[420px] items-center justify-end -right-24 lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:min-h-0 lg:w-[60vw] lg:max-w-[1100px]"
       >
         <Image
           src="/presence/CTA-Globe.png"

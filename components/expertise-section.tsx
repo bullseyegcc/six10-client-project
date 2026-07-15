@@ -1,3 +1,5 @@
+import type { CSSProperties } from "react";
+
 import type { Dictionary } from "@/get-dictionary";
 
 import { CtaLink } from "./cta-link";
@@ -34,23 +36,25 @@ function ExpertiseItem({
 }: ExpertiseItemProps) {
   return (
     <div
-      className="sticky"
-      style={{
-        top: `calc(${STACK_TOP_REM}rem + ${index * STACK_STEP_REM}rem)`,
-        zIndex: index + 1,
-      }}
+      className="relative top-auto lg:sticky lg:[top:var(--expertise-stack-top)]"
+      style={
+        {
+          zIndex: index + 1,
+          "--expertise-stack-top": `calc(${STACK_TOP_REM}rem + ${index * STACK_STEP_REM}rem)`,
+        } as CSSProperties
+      }
     >
       <article
-        className={`border-b border-[#1a2241] bg-white pb-10 sm:py-10 transition-shadow duration-300 lg:py-12 ${
+        className={`border-b border-[#1a2241] bg-white pb-10 sm:py-10 lg:py-12 lg:transition-shadow lg:duration-300 ${
           index === total - 1 ? "shadow-none" : ""
         }`}
       >
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:gap-10">
-          <div className="relative pt-16 lg:pt-20">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] lg:gap-10 pt-8">
+          <div className="relative pt-2 sm:pt-16 lg:pt-20">
             <div className="flex items-start gap-3 sm:block">
               <span
                 aria-hidden
-                className="mt-[calc((1lh-24px)/2)] h-6 w-[5px] shrink-0 bg-[#1a2241] text-[26px] leading-[1.1] transition-transform duration-500 ease-out sm:absolute sm:left-0 sm:top-16 sm:mt-0 sm:h-[21px] sm:w-[18px] lg:top-18"
+                className="mt-[calc((1lh-24px)/2)] h-6 w-[5px] shrink-0 bg-[#1a2241] text-[26px] leading-[1.1] sm:absolute sm:left-0 sm:top-16 sm:mt-0 sm:h-[21px] sm:w-[18px] lg:top-18"
               />
               <h3 className="max-w-full flex-1 text-[26px] font-normal capitalize leading-[1.1] tracking-[-0.01em] text-black sm:max-w-[265px] sm:pl-[18px] sm:text-[38px] sm:leading-[42px] lg:pl-[30px]">
                 {title}
@@ -68,7 +72,7 @@ function ExpertiseItem({
                 src={imageSrc}
                 alt=""
                 aria-hidden
-                className={`h-full w-full object-contain object-center transition-transform duration-500 ease-out hover:scale-[1.03] ${
+                className={`h-full w-full object-contain object-center lg:transition-transform lg:duration-500 lg:ease-out lg:hover:scale-[1.03] ${
                   GREY_BG_BLEND_IMAGES.has(imageSrc)
                     ? "mix-blend-hard-light"
                     : ""
@@ -96,13 +100,13 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
     <section id="expertise" className="bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12 lg:px-16">
         <div className="lg:grid lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
-          <div className="flex flex-col justify-between gap-12 py-0 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:self-start lg:py-32">
-            <div className="flex flex-col gap-10 lg:gap-12">
-              <ScrollReveal>
+          <div className="flex flex-col gap-6 pb-0 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:justify-between lg:gap-12 lg:self-start lg:pb-0 lg:py-32">
+            <div className="flex flex-col gap-4 lg:gap-12">
+              <ScrollReveal disableBelow="lg">
                 <SectionSubtitle label={expertise.subtitle} variant="large" />
               </ScrollReveal>
 
-              <ScrollReveal delay={100}>
+              <ScrollReveal delay={100} disableBelow="lg">
                 <h2 className="text-5xl font-medium leading-[1.15] tracking-[-0.028em] text-[#1a2241] sm:text-6xl sm:leading-[74px]">
                   {expertise.headline.part1}
                   <span className="text-[#ababab]">
@@ -131,9 +135,16 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
               />
             ))}
 
-            <div aria-hidden className="h-[30vh] min-h-[12rem] lg:h-[40vh]" />
+            <div
+              aria-hidden
+              className="hidden h-[30vh] min-h-[12rem] lg:block lg:h-[40vh]"
+            />
           </div>
-          <ScrollReveal delay={80} className="flex justify-center lg:hidden">
+          <ScrollReveal
+            delay={80}
+            disableBelow="lg"
+            className="flex justify-center lg:hidden"
+          >
             <CtaLink
               href="#contact"
               variant="dark"
