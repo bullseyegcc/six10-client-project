@@ -98,7 +98,7 @@ export function ExpertiseSection({ dictionary }: ExpertiseSectionProps) {
 
   return (
     <section id="expertise" className="bg-white">
-      <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12 lg:px-16">
+      <div className="mx-auto w-full max-w-[1440px] px-6 py-12 lg:py-0 md:px-12 lg:px-16">
         <div className="lg:grid lg:grid-cols-[minmax(0,367px)_minmax(0,1fr)] lg:gap-16 xl:gap-24">
           <div className="flex flex-col gap-6 pb-0 lg:sticky lg:top-24 lg:min-h-[calc(100vh-6rem)] lg:justify-between lg:gap-12 lg:self-start lg:pb-0 lg:py-32">
             <div className="flex flex-col gap-4 lg:gap-12">

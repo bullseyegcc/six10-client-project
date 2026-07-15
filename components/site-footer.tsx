@@ -31,12 +31,12 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
           width={256}
           height={241}
           aria-hidden
-          className="h-auto w-[180px] sm:w-[220px] lg:w-[256px]"
+          className="h-auto w-[160px] sm:w-[220px] lg:w-[256px]"
         />
       </div>
 
       <div className="relative mx-auto grid w-full max-w-[1440px] gap-12 px-6 py-16 md:px-12 md:py-20 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-24">
-        <ScrollReveal className="flex flex-col gap-10 lg:gap-12">
+        <ScrollReveal className="order-2 flex flex-col gap-10 pb-24 sm:pb-0 lg:order-1 lg:gap-12">
           <div className="relative h-10 w-[161px] shrink-0 md:h-14 md:w-[225px]">
             <Image
               src="/footer/six10-logo-footer.png"
@@ -94,7 +94,11 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
           </ScrollReveal>
         </ScrollReveal>
 
-        <ScrollReveal direction="right" delay={100}>
+        <ScrollReveal
+          direction="right"
+          delay={100}
+          className="order-1 lg:order-2"
+        >
           <div className="relative bg-white px-6 py-8 sm:px-8 sm:py-10">
             <div className="pointer-events-none absolute -right-3 -top-3 sm:-right-3 sm:-top-4">
               <Image
