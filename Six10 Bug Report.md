@@ -49,6 +49,8 @@ The **Email** field accepts invalid email formats instead of validating the inpu
 3. Align content properly using a clean grid or card layout.
 4. Maintain consistent colors and styling with the rest of the website.
 
+**Developer note:** They are same as the design
+
 **![][image5]**
 
 **Bug ID: 006**
