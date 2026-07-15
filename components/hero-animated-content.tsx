@@ -2,10 +2,13 @@
 
 import { useEffect, useState } from "react";
 
+import type { Locale } from "@/i18n-config";
+
 import { CtaLink } from "./cta-link";
 import { HeroRevealHeadline } from "./hero-reveal-headline";
 
 type HeroAnimatedContentProps = {
+  locale: Locale;
   headline: {
     part1: string;
     part2: string;
@@ -18,6 +21,7 @@ type HeroAnimatedContentProps = {
 const ASIDE_DELAY_MS = 380;
 
 export function HeroAnimatedContent({
+  locale,
   headline,
   description,
   cta,
@@ -41,14 +45,32 @@ export function HeroAnimatedContent({
     return () => window.clearTimeout(timer);
   }, []);
 
-  return (
-    <div className="grid items-end gap-8 lg:grid-cols-2 lg:gap-12">
-      <HeroRevealHeadline
-        parts={[
+  const headlineParts =
+    locale === "de"
+      ? [
+          {
+            text: headline.part1,
+            className: "whitespace-nowrap text-white",
+          },
+          {
+            text: [headline.part2, headline.part3].filter(Boolean).join(" "),
+            className: "whitespace-nowrap text-white",
+            breakBefore: true,
+          },
+        ]
+      : [
           { text: headline.part1, className: "text-white" },
           { text: headline.part2, className: "text-[#8b9bb4]" },
           { text: headline.part3, className: "text-[#8b9bb4]" },
-        ]}
+        ];
+
+  return (
+    <div className="grid items-end gap-8 lg:grid-cols-2 lg:gap-12">
+      <HeroRevealHeadline
+        parts={headlineParts}
+        className={
+          locale === "de" ? "max-w-none lg:max-w-[min(100%,56rem)]" : ""
+        }
       />
 
       <div

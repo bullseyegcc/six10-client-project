@@ -134,6 +134,8 @@ The **Presence** section does not match the approved Figma design. The **heading
 
 The **main heading text styling** and the **button text styling** do not match the approved Figma design. Differences in typography, font size, weight, spacing, or styling result in an inconsistent user interface.
 
+**Developer note:** Resolved
+
 ![][image16] ![][image17]
 
 **Bug ID: 014**

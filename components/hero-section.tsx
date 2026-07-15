@@ -47,6 +47,7 @@ export function HeroSection({ dictionary, locale }: HeroSectionProps) {
 
       <div className="relative z-10 mx-auto flex min-h-[75svh] w-full max-w-[1440px] flex-col justify-end px-6 pb-18 pt-28 md:min-h-screen md:px-12 md:pb-16 md:pt-32 lg:px-16 lg:pb-24">
         <HeroAnimatedContent
+          locale={locale}
           headline={hero.headline}
           description={hero.description}
           cta={hero.cta}
