@@ -23,23 +23,34 @@ export function HeroRevealHeadline({
   onComplete,
 }: HeroRevealHeadlineProps) {
   const [visible, setVisible] = useState(false);
-  const words = useMemo(
-    () =>
-      parts
-        .filter((part) => part.text.trim().length > 0)
-        .flatMap((part, partIndex) =>
-          part.text
-            .trim()
-            .split(/ +/)
-            .filter(Boolean)
-            .map((word, wordIndex) => ({
-              word,
-              className: part.className,
-              breakBefore: Boolean(part.breakBefore) && wordIndex === 0,
-              key: `${partIndex}-${wordIndex}`,
-            })),
-        ),
-    [parts],
+
+  const partsWithWords = useMemo(() => {
+    let wordOffset = 0;
+
+    return parts
+      .filter((part) => part.text.trim().length > 0)
+      .map((part, partIndex) => {
+        const words = part.text
+          .trim()
+          .replace(/\u00A0/g, " ")
+          .split(/\s+/)
+          .filter(Boolean);
+        const startIndex = wordOffset;
+        wordOffset += words.length;
+
+        return {
+          className: part.className,
+          breakBefore: Boolean(part.breakBefore),
+          words,
+          partIndex,
+          startIndex,
+        };
+      });
+  }, [parts]);
+
+  const wordCount = useMemo(
+    () => partsWithWords.reduce((count, part) => count + part.words.length, 0),
+    [partsWithWords],
   );
 
   useEffect(() => {
@@ -54,14 +65,14 @@ export function HeroRevealHeadline({
     }
 
     const frame = window.requestAnimationFrame(() => setVisible(true));
-    const totalMs = (words.length - 1) * WORD_STAGGER_MS + WORD_DURATION_MS;
+    const totalMs = (wordCount - 1) * WORD_STAGGER_MS + WORD_DURATION_MS;
     const timer = window.setTimeout(() => onComplete?.(), totalMs);
 
     return () => {
       window.cancelAnimationFrame(frame);
       window.clearTimeout(timer);
     };
-  }, [onComplete, words.length]);
+  }, [onComplete, wordCount]);
 
   return (
     <h1
@@ -69,20 +80,31 @@ export function HeroRevealHeadline({
         className || "max-w-2xl"
       }`}
     >
-      {words.map((item, index) => (
-        <Fragment key={item.key}>
-          {item.breakBefore ? <br /> : index > 0 ? " " : null}
-          <span
-            className={`inline-block ${item.className} ${
-              visible ? "hero-word-enter" : "hero-word-pending"
-            }`}
-            style={
-              visible
-                ? { animationDelay: `${index * WORD_STAGGER_MS}ms` }
-                : undefined
-            }
-          >
-            {item.word}
+      {partsWithWords.map((part) => (
+        <Fragment key={part.partIndex}>
+          {part.breakBefore ? <br /> : part.partIndex > 0 ? " " : null}
+          <span className={part.className}>
+            {part.words.map((word, indexInPart) => {
+              const index = part.startIndex + indexInPart;
+
+              return (
+                <Fragment key={`${part.partIndex}-${indexInPart}`}>
+                  {indexInPart > 0 ? " " : null}
+                  <span
+                    className={`inline-block ${
+                      visible ? "hero-word-enter" : "hero-word-pending"
+                    }`}
+                    style={
+                      visible
+                        ? { animationDelay: `${index * WORD_STAGGER_MS}ms` }
+                        : undefined
+                    }
+                  >
+                    {word}
+                  </span>
+                </Fragment>
+              );
+            })}
           </span>
         </Fragment>
       ))}

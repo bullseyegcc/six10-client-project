@@ -50,11 +50,11 @@ export function HeroAnimatedContent({
       ? [
           {
             text: headline.part1,
-            className: "whitespace-nowrap text-white",
+            className: "text-white lg:whitespace-nowrap",
           },
           {
             text: [headline.part2, headline.part3].filter(Boolean).join(" "),
-            className: "whitespace-nowrap text-white",
+            className: "text-white lg:whitespace-nowrap",
             breakBefore: true,
           },
         ]
@@ -69,7 +69,7 @@ export function HeroAnimatedContent({
       <HeroRevealHeadline
         parts={headlineParts}
         className={
-          locale === "de" ? "max-w-none lg:max-w-[min(100%,56rem)]" : ""
+          locale === "de" ? "max-w-2xl lg:max-w-[min(100%,56rem)]" : ""
         }
       />
 
