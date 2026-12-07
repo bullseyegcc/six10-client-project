@@ -43,10 +43,10 @@ function ApproachCard({
       <article
         onMouseEnter={onHoverStart}
         onMouseLeave={onHoverEnd}
-        className={`relative flex flex-col overflow-hidden px-7 pb-10 pt-8 transition-[height,background-color,color] duration-500 ease-out sm:px-8 sm:pt-10 ${
+        className={`relative flex flex-col overflow-hidden px-7 pt-8 transition-[min-height,padding,background-color,color] duration-500 ease-out sm:px-8 sm:pt-10 ${
           isActive
-            ? "z-10 h-[552px] bg-[#1a2241] text-white"
-            : "h-[316px] bg-white text-black"
+            ? "z-10 min-h-[552px] bg-[#1a2241] pb-[160px] text-white sm:pb-[200px] md:min-h-[580px] xl:min-h-[620px]"
+            : "min-h-[380px] bg-white pb-10 text-black md:min-h-[450px]"
         }`}
       >
         <Image
@@ -60,12 +60,12 @@ function ApproachCard({
           }`}
         />
 
-        <div className="relative z-10 mt-16 sm:mt-20">
-          <h3 className="text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 sm:text-[44px]">
+        <div className="relative z-10 mt-16 sm:mt-20 xl:mt-14">
+          <h3 className="hyphens-auto break-words text-[36px] font-medium leading-[42px] tracking-[-0.01em] transition-colors duration-300 sm:text-[44px] xl:text-[32px] xl:leading-[38px]">
             {title}
           </h3>
           <p
-            className={`mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] transition-colors duration-300 sm:min-h-24 sm:text-2xl sm:leading-8 ${
+            className={`mt-2 max-w-[442px] text-xl leading-8 tracking-[-0.015em] transition-colors duration-300 sm:min-h-24 sm:text-2xl sm:leading-8 xl:text-xl xl:leading-7 ${
               isActive ? "text-white" : "text-[#757575]"
             }`}
           >
@@ -86,7 +86,7 @@ function ApproachCard({
             fill
             aria-hidden
             className="object-contain object-bottom"
-            sizes="(max-width: 768px) 100vw, 33vw"
+            sizes="(max-width: 768px) 100vw, (max-width: 1279px) 50vw, 25vw"
           />
         </div>
       </article>
@@ -117,7 +117,7 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
           </h2>
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 md:h-[552px] md:grid-cols-3 md:items-end">
+        <div className="grid grid-cols-1 md:grid-cols-2 md:items-end xl:min-h-[620px] xl:grid-cols-4">
           {approach.items.map((item, index) => (
             <ApproachCard
               key={item.title}

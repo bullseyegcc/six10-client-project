@@ -15,83 +15,83 @@
   },
   "hero": {
     "headline": {
-      "part1": "Building the Foundations",
-      "part2": "of a",
+      "part1": "Investing",
+      "part2": "in a",
       "part3": "Resilient Future."
     },
-    "description": "SIX10 Strategic Group AG is a Swiss-based strategic advisory and project development platform focused on resilience, infrastructure, real assets, and long-term value creation.",
+    "description": "SIX10 Strategic Group AG is a Swiss family-led principal investment holding company focused on infrastructure, real assets and industries of enduring strategic relevance.",
     "cta": "REACH US"
   },
   "about": {
     "subtitle": "about us",
-    "description": "We work with infrastructure developers, asset owners, investors, industrial partners, and institutional stakeholders to identify opportunities, structure partnerships, and support the execution of global strategic projects."
+    "description": "Guided by a long-term ownership philosophy, we invest proprietary capital in opportunities that combine economic resilience, sustainable value creation and future growth."
   },
   "expertise": {
-    "subtitle": "expertise",
+    "subtitle": "focus",
     "headline": {
-      "part1": "What We ",
-      "part2": "Do"
+      "part1": "Investment Focus",
+      "part2": ""
     },
     "cta": "REACH US",
     "items": [
       {
-        "title": "Strategic advisory",
-        "description": "Supporting decision-makers with market intelligence, strategic planning, international business development, and cross-border opportunities."
+        "title": "Infrastructure",
+        "description": "Essential infrastructure, utilities, engineering and infrastructure-related businesses."
       },
       {
-        "title": "Resilience & Infrastructure",
-        "description": "Supporting the development of resilient infrastructure and technologies, long-term sustainability initiatives, and projects designed to enhance operational continuity and future readiness."
+        "title": "Real Assets",
+        "description": "Tangible assets with enduring economic value and strong long-term fundamentals."
       },
       {
-        "title": "Project Development & Partnerships",
-        "description": "Bringing together expertise, capital, and execution partners to advance complex projects and strategic initiatives."
+        "title": "Established Businesses",
+        "description": "Cash-generative companies with resilient business models, durable demand and sustainable earnings."
       },
       {
-        "title": "Strategic Projects",
-        "description": "Identifying and supporting opportunities involving infrastructure, industrial capabilities, real assets, and essential supply chain security."
-      },
-      {
-        "title": "Principal Investments",
-        "description": "We selectively invest our own capital in opportunities aligned with our long-term vision for resilience, security, infrastructure, and sustainable value creation."
+        "title": "Technology & Innovation",
+        "description": "Artificial intelligence, emerging technologies and businesses positioned to benefit from structural economic and technological change."
       }
     ]
   },
   "approach": {
     "subtitle": "approach",
     "headline": {
-      "part1": "Our",
+      "part1": "Investment",
       "part2": " Approach"
     },
     "items": [
       {
-        "title": "Discreet",
-        "description": "We value confidentiality, trust, and lasting relationships."
+        "title": "Direct Investment",
+        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
       },
       {
-        "title": "Independent",
-        "description": "We act with objectivity and a long-term perspective."
+        "title": "Club Deals & Co-Investments",
+        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
       },
       {
-        "title": "Strategic",
-        "description": "We focus on opportunities that create sustainable economic and societal value."
+        "title": "Strategic Partnerships",
+        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
+      },
+      {
+        "title": "Opportunistic Fund Investments ",
+        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
       }
     ]
   },
   "focus": {
     "subtitle": "focus",
     "headline": {
-      "part1": "Areas ",
-      "part2": "of Focus"
+      "part1": "Our ",
+      "part2": "Philosophy"
     },
     "items": [
-      { "title": "Resilience", "number": "01" },
-      { "title": "Infrastructure and Technology", "number": "02" },
-      { "title": "Real Assets", "number": "03" },
-      { "title": "Industrial Development", "number": "04" },
-      { "title": "Future-Proof Technologies", "number": "05" },
-      { "title": "Sustainable Growth", "number": "06" },
-      { "title": "Long-Term Value Creation & Supply-Chains", "number": "07" },
-      { "title": "International Partnerships", "number": "08" }
+      {
+        "title": "Independent. Selective. Long-term.",
+        "subtitle": "Preserving capital. Creating enduring value. Investing across generations"
+      },
+      {
+        "title": "Swiss Roots. Global Perspective.",
+        "subtitle": "Headquartered in Zug, Switzerland, with an international investment perspective"
+      }
     ]
   },
   "presence": {

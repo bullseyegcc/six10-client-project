@@ -15,83 +15,83 @@
   },
   "hero": {
     "headline": {
-      "part1": "Resilienz gestalten.",
-      "part2": "Zukunft sichern.",
+      "part1": "Investieren in eine",
+      "part2": "resiliente Zukunft.",
       "part3": ""
     },
-    "description": "SIX10 Strategic Group AG ist ein Schweizer Unternehmen für strategische Beratung, Projektentwicklung und Investitionen.",
+    "description": "SIX10 Strategic Group AG ist eine familiengeführte Schweizer Beteiligungsholding mit Fokus auf Infrastruktur, Sachwerte und Branchen von dauerhafter strategischer Relevanz.",
     "cta": "Erreich uns"
   },
   "about": {
     "subtitle": "über uns",
-    "description": "Wir unterstützen Unternehmen, Investoren und Projektpartner dabei, Chancen zu identifizieren, Partnerschaften zu strukturieren und langfristige Projekte mit nachhaltigem wirtschaftlichem Potenzial voranzubringen."
+    "description": "Geleitet von einer langfristigen Eigentümerphilosophie investieren wir eigenes Kapital in Opportunitäten, die wirtschaftliche Resilienz, nachhaltige Wertschöpfung und zukünftiges Wachstum verbinden."
   },
   "expertise": {
-    "subtitle": "Sachverstand",
+    "subtitle": "Fokus",
     "headline": {
-      "part1": "Was wir ",
-      "part2": "tun"
+      "part1": "Investitionsfokus",
+      "part2": ""
     },
     "cta": "Erreich uns",
     "items": [
       {
-        "title": "Strategische Beratung",
-        "description": "Unterstützung von Unternehmen, Investoren und Projektträgern in den Bereichen Strategie, Marktanalyse, Geschäftsentwicklung und grenzüberschreitende Kooperationen."
+        "title": "Infrastruktur",
+        "description": "Systemrelevante Infrastruktur, Versorgungsbetriebe, Engineering und infrastrukturnahe Unternehmen."
       },
       {
-        "title": "Projektentwicklung",
-        "description": "Identifikation, Bewertung und Weiterentwicklung von Projekten mit langfristigem Wertschöpfungspotenzial durch strukturierte Partnerschaften und gezielte Zusammenarbeit."
+        "title": "Sachwerte",
+        "description": "Sachwerte mit dauerhaftem wirtschaftlichem Wert und soliden langfristigen Fundamentaldaten."
       },
       {
-        "title": "Infrastruktur & Entwicklung",
-        "description": "Begleitung von Initiativen im Bereich Infrastruktur, nachhaltige Entwicklung und langfristige wirtschaftliche Wertschöpfung."
+        "title": "Etablierte Unternehmen",
+        "description": "Cashflow-starke Unternehmen mit resilienten Geschäftsmodellen, beständiger Nachfrage und nachhaltigen Erträgen."
       },
       {
-        "title": "Internationale Partnerschaften",
-        "description": "Vernetzung von Expertise, Kapital und Geschäftsmöglichkeiten zwischen der Schweiz und der Welt."
-      },
-      {
-        "title": "Eigeninvestitionen",
-        "description": "Selektive Investitionen von Eigenkapital in Projekte und Partnerschaften, die mit unseren langfristigen Interessengebieten und unserer strategischen Ausrichtung übereinstimmen."
+        "title": "Technologie & Innovation",
+        "description": "Künstliche Intelligenz, neue Technologien und Unternehmen, die vom strukturellen wirtschaftlichen und technologischen Wandel profitieren."
       }
     ]
   },
   "approach": {
     "subtitle": "Verfahren",
     "headline": {
-      "part1": "Unser ",
-      "part2": "Ansatz"
+      "part1": "Investment",
+      "part2": "ansatz"
     },
     "items": [
       {
-        "title": "Diskret",
-        "description": "Vertrauen und Verlässlichkeit stehen im Mittelpunkt unserer Arbeit."
+        "title": "Direkt\u00ADinvestitionen",
+        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
       },
       {
-        "title": "Unabhängig",
-        "description": "Wir handeln objektiv und mit langfristiger Perspektive."
+        "title": "Club Deals & Co-Investments",
+        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
       },
       {
-        "title": "Langfristig",
-        "description": "Wir konzentrieren uns auf nachhaltige Wertschöpfung und strategische Partnerschaften."
+        "title": "Strategische Partner\u00ADschaften",
+        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
+      },
+      {
+        "title": "Opportunis\u00ADtische Fonds\u00ADinvestments",
+        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
       }
     ]
   },
   "focus": {
     "subtitle": "Fokus",
     "headline": {
-      "part1": "Fokus",
-      "part2": "bereiche"
+      "part1": "Unsere ",
+      "part2": "Philosophie"
     },
     "items": [
-      { "title": "Resilienz", "number": "01" },
-      { "title": "Infrastruktur und Technologie", "number": "02" },
-      { "title": "Real Assets", "number": "03" },
-      { "title": "Industrielle Entwicklung", "number": "04" },
-      { "title": "Zukunftsorientierte Lösungen", "number": "05" },
-      { "title": "Nachhaltiges Wachstum", "number": "06" },
-      { "title": "Langfristige Wertschöpfung", "number": "07" },
-      { "title": "Internationale Partnerschaften", "number": "08" }
+      {
+        "title": "Unabhängig. Selektiv. Langfristig.",
+        "subtitle": "Kapital erhalten. Bleibende Werte schaffen. Über Generationen investieren"
+      },
+      {
+        "title": "Schweizer Wurzeln. Globale Perspektive.",
+        "subtitle": "Mit Sitz in Zug, Schweiz, und einer internationalen Investitionsperspektive"
+      }
     ]
   },
   "presence": {
