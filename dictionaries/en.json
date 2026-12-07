@@ -43,7 +43,7 @@
         "description": "Tangible assets with enduring economic value and strong long-term fundamentals."
       },
       {
-        "title": "Established Businesses",
+        "title": "Essential Businesses",
         "description": "Cash-generative companies with resilient business models, durable demand and sustainable earnings."
       },
       {
@@ -58,27 +58,28 @@
       "part1": "Investment",
       "part2": " Approach"
     },
+    "description": "We invest independently and alongside selected, like-minded investment partners.",
     "items": [
       {
-        "title": "Direct Investment",
-        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
+        "title": "Direct Investments",
+        "description": "We deploy proprietary capital directly into businesses and assets with strong fundamentals, resilient business models and long-term value creation potential."
       },
       {
         "title": "Club Deals & Co-Investments",
-        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
+        "description": "We invest alongside selected family offices and like-minded investors, combining capital, expertise and shared long-term interests."
       },
       {
         "title": "Strategic Partnerships",
-        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
+        "description": "We establish long-term partnerships and joint ventures with experienced operators and industry leaders to develop businesses and unlock strategic value."
       },
       {
-        "title": "Opportunistic Fund Investments ",
-        "description": "Our approach is guided by disciplined capital allocation, alignment of interests and long-term ownership."
+        "title": "Opportunistic Fund Investments",
+        "description": "We selectively invest in third-party funds that provide access to specialised expertise, attractive markets and complementary investment strategies."
       }
     ]
   },
   "focus": {
-    "subtitle": "focus",
+    "subtitle": "Ethos",
     "headline": {
       "part1": "Our ",
       "part2": "Philosophy"

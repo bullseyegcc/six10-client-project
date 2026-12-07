@@ -58,22 +58,23 @@
       "part1": "Investment",
       "part2": "ansatz"
     },
+    "description": "Wir investieren unabhängig sowie gemeinsam mit ausgewählten, gleichgesinnten Investmentpartnern.",
     "items": [
       {
-        "title": "Direkt\u00ADinvestitionen",
-        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
+        "title": "Direkt\u00adinvestitionen",
+        "description": "Wir investieren eigenes Kapital direkt in Unternehmen und Vermögenswerte mit soliden Fundamentaldaten, resilienten Geschäftsmodellen und langfristigem Wertschöpfungspotenzial."
       },
       {
         "title": "Club Deals & Co-Investments",
-        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
+        "description": "Wir investieren gemeinsam mit ausgewählten Family Offices und gleichgesinnten Investoren und bündeln Kapital, Expertise und gemeinsame langfristige Interessen."
       },
       {
-        "title": "Strategische Partner\u00ADschaften",
-        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
+        "title": "Strategische Partner\u00adschaften",
+        "description": "Wir gehen langfristige Partnerschaften und Joint Ventures mit erfahrenen Betreibern und Branchenführern ein, um Unternehmen weiterzuentwickeln und strategischen Mehrwert zu erschließen."
       },
       {
-        "title": "Opportunis\u00ADtische Fonds\u00ADinvestments",
-        "description": "Unser Ansatz basiert auf disziplinierter Kapitalallokation, gleichgerichteten Interessen und langfristigem Eigentum."
+        "title": "Opportunis\u00adtische Fonds\u00adinvestments",
+        "description": "Wir investieren selektiv in Drittfonds, die Zugang zu spezialisierter Expertise, attraktiven Märkten und ergänzenden Anlagestrategien bieten."
       }
     ]
   },
