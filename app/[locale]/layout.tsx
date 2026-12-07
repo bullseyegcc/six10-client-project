@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import helveticaNowDisplay from "@/app/fonts/helvetica-now-display";
-import { i18n, type Locale } from "@/i18n-config";
+import { enabledLocales, isEnabledLocale } from "@/i18n-config";
 
 import "../globals.css";
 
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 export async function generateStaticParams() {
-  return i18n.locales.map((locale) => ({ locale }));
+  return enabledLocales.map((locale) => ({ locale }));
 }
 
 export default async function LocaleLayout({
@@ -22,7 +22,7 @@ export default async function LocaleLayout({
 }: LayoutProps<"/[locale]">) {
   const { locale } = await params;
 
-  if (!i18n.locales.includes(locale as Locale)) {
+  if (!isEnabledLocale(locale)) {
     notFound();
   }
 

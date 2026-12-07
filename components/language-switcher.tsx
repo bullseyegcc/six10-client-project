@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-import { i18n, type Locale } from "@/i18n-config";
+import { enabledLocales, type Locale } from "@/i18n-config";
 
 const LOCALE_LABELS: Record<Locale, string> = {
   en: "Eng",
@@ -87,7 +87,7 @@ export function LanguageSwitcher({ locale, label }: LanguageSwitcherProps) {
           aria-label={label}
           className="absolute right-0 top-[calc(100%+8px)] min-w-full overflow-hidden rounded-xl border border-white/20 bg-[#1A2241] py-1 shadow-lg"
         >
-          {i18n.locales.map((option) => {
+          {enabledLocales.map((option) => {
             const isActive = option === locale;
 
             return (

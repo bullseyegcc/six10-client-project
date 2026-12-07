@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 
-import type { Locale } from "@/i18n-config";
+import { enabledLocales, type Locale } from "@/i18n-config";
 
 import { LanguageSwitcher } from "./language-switcher";
 import { SiteMenu, type MenuItem } from "./site-menu";
@@ -49,7 +49,9 @@ export function SiteHeader({
           />
 
           <div className="flex shrink-0 items-center gap-3 sm:gap-4">
-            <LanguageSwitcher locale={locale} label={languageLabel} />
+            {enabledLocales.length > 1 && (
+              <LanguageSwitcher locale={locale} label={languageLabel} />
+            )}
 
             <button
               type="button"
