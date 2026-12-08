@@ -104,7 +104,7 @@ export function ApproachSection({ dictionary }: ApproachSectionProps) {
   const activeIndex = hoveredIndex ?? defaultIndex;
 
   return (
-    <section className="bg-[#F8F9FA]">
+    <section id="approach" className="bg-[#F8F9FA]">
       <div className="mx-auto w-full max-w-[1440px] px-6 pb-20 pt-20 md:px-12 md:pb-28 md:pt-28 lg:px-16 lg:pb-32 lg:pt-32">
         <ScrollReveal className="mb-12 flex flex-col md:grid md:grid-cols-[1fr_auto] md:items-start md:gap-x-12 lg:mb-16">
           <SectionSubtitle

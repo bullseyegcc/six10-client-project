@@ -8,8 +8,10 @@
     "menuItems": [
       { "label": "Home", "href": "#top" },
       { "label": "About Us", "href": "#about" },
-      { "label": "Expertise", "href": "#expertise" },
-      { "label": "Focus", "href": "#focus" },
+      { "label": "Focus", "href": "#expertise" },
+      { "label": "Approach", "href": "#approach" },
+      { "label": "Ethos", "href": "#focus" },
+      { "label": "Presence", "href": "#presence" },
       { "label": "Contact Us", "href": "#contact" }
     ]
   },

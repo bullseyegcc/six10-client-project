@@ -8,8 +8,10 @@
     "menuItems": [
       { "label": "Startseite", "href": "#top" },
       { "label": "Über uns", "href": "#about" },
-      { "label": "Expertise", "href": "#expertise" },
-      { "label": "Fokus", "href": "#focus" },
+      { "label": "Fokus", "href": "#expertise" },
+      { "label": "Verfahren", "href": "#approach" },
+      { "label": "Ethos", "href": "#focus" },
+      { "label": "Gegenwart", "href": "#presence" },
       { "label": "Kontakt", "href": "#contact" }
     ]
   },
@@ -79,7 +81,7 @@
     ]
   },
   "focus": {
-    "subtitle": "Fokus",
+    "subtitle": "Ethos",
     "headline": {
       "part1": "Unsere ",
       "part2": "Philosophie"

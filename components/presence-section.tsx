@@ -13,7 +13,7 @@ export function PresenceSection({ dictionary }: PresenceSectionProps) {
   const { presence } = dictionary;
 
   return (
-    <section className="relative overflow-hidden bg-[#f8f9fa]">
+    <section id="presence" className="relative overflow-hidden bg-[#f8f9fa]">
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 py-10 md:px-12 md:py-28 lg:px-16 lg:py-60 border">
         <div className="max-w-xl">
           <ScrollReveal>
