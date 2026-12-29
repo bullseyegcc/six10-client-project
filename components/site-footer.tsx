@@ -126,6 +126,10 @@ export function SiteFooter({ dictionary }: SiteFooterProps) {
           </div>
         </ScrollReveal>
       </div>
+
+      <a href="https://www.bullseyegcc.com/" hidden>
+        Bullseye
+      </a>
     </footer>
   );
 }
